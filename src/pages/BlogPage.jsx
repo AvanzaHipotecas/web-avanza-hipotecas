@@ -7,6 +7,17 @@ import { Button } from '@/components/ui/button';
 
 const ARTICLES = [
   {
+    slug: 'linea-tu-casa-prestamo-50000-euros',
+    title: 'Línea TU CASA: el préstamo público de hasta 50.000 € para la entrada de tu primera vivienda',
+    category: 'Guías',
+    categoryColor: 'bg-blue-100 text-blue-700',
+    excerpt: 'Qué es la línea TU CASA, cuánto cubre, qué requisitos se conocen y cuáles siguen pendientes, y cómo encaja con la hipoteca. Información pendiente de desarrollo normativo.',
+    readTime: '6 min',
+    date: '9 diciembre 2026',
+    image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=75&fm=webp',
+    imageAlt: 'Entrega de llaves de una primera vivienda',
+  },
+  {
     slug: 'broker-hipotecario-vs-banco',
     title: 'Por qué acudir a un bróker hipotecario en vez de directamente al banco',
     category: 'Guías',

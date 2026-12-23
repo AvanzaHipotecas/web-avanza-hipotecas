@@ -129,7 +129,7 @@ const Hero = () => {
               transition={{ delay: 0.2 }}
               className="text-4xl md:text-6xl xl:text-[2.6rem] 2xl:text-6xl [text-wrap:balance] font-display font-bold leading-tight mb-5 text-white"
             >
-              Encontramos y negociamos<span className="block text-[#35E0C0]">la mejor hipoteca para ti</span>
+              Encontramos y&nbsp;negociamos<span className="block text-[#35E0C0]">la mejor hipoteca para ti</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}

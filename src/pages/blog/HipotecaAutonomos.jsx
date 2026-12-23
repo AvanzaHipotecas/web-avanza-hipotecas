@@ -34,9 +34,9 @@ const HipotecaAutonomos = () => {
     <>
       <Helmet>
         <title>Hipoteca para autónomos en 2026: cómo conseguirla | Avanza Hipotecas</title>
-        <meta name="description" content="Guía para autónomos que quieren pedir una hipoteca en 2026: qué documentación piden los bancos, qué perfil se valora más y por qué un broker marca la diferencia. Consulta gratuita." />
+        <meta name="description" content="Hipoteca para autónomos en 2026: qué documentación piden los bancos, qué perfil se valora más y por qué un broker marca la diferencia." />
         <meta property="og:title" content="Hipoteca para autónomos en 2026: cómo conseguirla | Avanza Hipotecas" />
-        <meta property="og:description" content="Guía para autónomos que quieren pedir una hipoteca en 2026: qué documentación piden los bancos, qué perfil se valora más y por qué un broker marca la diferencia. Consulta gratuita." />
+        <meta property="og:description" content="Hipoteca para autónomos en 2026: qué documentación piden los bancos, qué perfil se valora más y por qué un broker marca la diferencia." />
         <meta property="og:url" content="https://avanzahipotecas.es/blog/hipoteca-para-autonomos-2026" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="article" />

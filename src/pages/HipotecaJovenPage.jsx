@@ -162,9 +162,9 @@ const HipotecaJovenPage = () => {
     <>
       <Helmet>
         <title>Hipoteca Joven | Hasta 95% de financiación para menores de 35 años | Avanza Hipotecas</title>
-        <meta name="description" content="Consigue tu primera hipoteca siendo joven. Financiación hasta el 95%, tipos bonificados, aval del Estado y plazos de hasta 40 años. Asesoramiento gratuito para menores de 35 años." />
+        <meta name="description" content="Hipoteca joven para menores de 35 años: financiación hasta el 95%, tipos bonificados, aval del Estado y plazos de hasta 40 años. Estudio gratuito." />
         <meta property="og:title" content="Hipoteca Joven | Hasta 95% de financiación para menores de 35 años | Avanza Hipotecas" />
-        <meta property="og:description" content="Consigue tu primera hipoteca siendo joven. Financiación hasta el 95%, tipos bonificados, aval del Estado y plazos de hasta 40 años. Asesoramiento gratuito para menores de 35 años." />
+        <meta property="og:description" content="Hipoteca joven para menores de 35 años: financiación hasta el 95%, tipos bonificados, aval del Estado y plazos de hasta 40 años. Estudio gratuito." />
         <meta property="og:url" content="https://avanzahipotecas.es/hipoteca-joven" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

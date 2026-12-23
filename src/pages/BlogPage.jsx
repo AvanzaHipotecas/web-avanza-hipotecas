@@ -191,9 +191,9 @@ const BlogPage = () => {
     <>
       <Helmet>
         <title>Blog de hipotecas | Consejos, guías y novedades | Avanza Hipotecas</title>
-        <meta name="description" content="Consejos prácticos, guías completas y novedades sobre hipotecas para que tomes las mejores decisiones. Artículos escritos por expertos en intermediación hipotecaria." />
+        <meta name="description" content="Guías prácticas y novedades sobre hipotecas: requisitos, tipos de interés, subrogación y ayudas, explicadas por expertos en intermediación hipotecaria." />
         <meta property="og:title" content="Blog de hipotecas | Consejos, guías y novedades | Avanza Hipotecas" />
-        <meta property="og:description" content="Consejos prácticos, guías completas y novedades sobre hipotecas para que tomes las mejores decisiones. Artículos escritos por expertos en intermediación hipotecaria." />
+        <meta property="og:description" content="Guías prácticas y novedades sobre hipotecas: requisitos, tipos de interés, subrogación y ayudas, explicadas por expertos en intermediación hipotecaria." />
         <meta property="og:url" content="https://avanzahipotecas.es/blog" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

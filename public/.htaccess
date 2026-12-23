@@ -1,5 +1,8 @@
 DirectorySlash Off
 
+# Unknown URLs: real HTTP 404 status with the branded 404 page.
+ErrorDocument 404 /404.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
@@ -8,16 +11,23 @@ DirectorySlash Off
   RewriteRule ^sitemap\.xml$ - [L,T=application/xml]
   RewriteRule ^robots\.txt$ - [L,T=text/plain]
 
+  # Trailing slash: /hipoteca-100/ -> 301 -> /hipoteca-100 (home "/" is untouched).
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Internal files must not be reachable as pages (would be a 200 duplicate).
+  RewriteRule ^(index|spa|404)$ - [R=404,L]
+
   # Prerendered pages: /hipoteca-100 -> /hipoteca-100.html (no trailing slash).
   # DirectorySlash Off stops Apache redirecting /blog to /blog/ (folder exists).
   RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}.html -f
-  RewriteRule ^(.+?)/?$ $1.html [L]
+  RewriteRule ^(.+)$ $1.html [L]
 
-  # React Router fallback: spa.html is the empty shell (no prerendered content)
-  RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /spa.html [L]
+  # Real routes that are NOT prerendered: serve the empty app shell and let
+  # React draw the page in the browser. Add a line here for each such route.
+  RewriteRule ^calculadora-privada$ /spa.html [L]
+
+  # Anything else that is not a file falls through to Apache's 404
+  # (ErrorDocument above), so there is no catch-all to the app any more.
 </IfModule>
 
 <IfModule mod_headers.c>

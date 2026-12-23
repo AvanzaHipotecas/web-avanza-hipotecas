@@ -37,6 +37,7 @@ const CalculadoraPrivadaPage   = lazy(() => import('@/pages/CalculadoraPrivadaPa
 const PoliticaCookiesPage      = lazy(() => import('@/pages/PoliticaCookiesPage'));
 const AvisoLegalPage           = lazy(() => import('@/pages/AvisoLegalPage'));
 const PoliticaPrivacidadPage   = lazy(() => import('@/pages/PoliticaPrivacidadPage'));
+const NotFoundPage             = lazy(() => import('@/pages/NotFoundPage'));
 
 function App() {
   const location = useLocation();
@@ -78,6 +79,7 @@ function App() {
             <Route path="/politica-cookies"                                    element={<PoliticaCookiesPage />} />
             <Route path="/aviso-legal"                                         element={<AvisoLegalPage />} />
             <Route path="/politica-privacidad"                                 element={<PoliticaPrivacidadPage />} />
+            <Route path="*"                                                   element={<NotFoundPage />} />
           </Routes>
         </AnimatePresence>
       </Suspense>

@@ -19,7 +19,7 @@ if (!template.includes('<div id="root"></div>')) {
 const appSrc = fs.readFileSync(path.join(root, 'src', 'App.jsx'), 'utf8');
 const routes = [...appSrc.matchAll(/<Route\s+path="([^"]+)"/g)]
   .map((m) => m[1])
-  .filter((p) => !EXCLUDED.has(p));
+  .filter((p) => !EXCLUDED.has(p) && p !== '*'); // '*' = página 404, se genera aparte
 
 const { render } = await import(pathToFileURL(ssrFile).href);
 
@@ -33,6 +33,24 @@ function outFileFor(route) {
 fs.writeFileSync(path.join(distDir, 'spa.html'), template, 'utf8');
 
 let failed = 0;
+
+// Página 404: se renderiza con una URL que no existe y se guarda como dist/404.html.
+// Apache la sirve con código 404 (ErrorDocument en .htaccess).
+try {
+  const { html, helmet } = await render('/pagina-no-encontrada');
+  const headExtra = [helmet.meta.toString(), helmet.link.toString(), helmet.script.toString()].filter(Boolean).join('\n    ');
+  const page = template
+    .replace(/<title>[\s\S]*?<\/title>/, helmet.title.toString())
+    .replace('</head>', `    ${headExtra}\n  </head>`)
+    .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
+  if (!page.includes('noindex')) throw new Error('404.html sin noindex');
+  fs.writeFileSync(path.join(distDir, '404.html'), page, 'utf8');
+  console.log('prerender OK  404.html');
+} catch (err) {
+  failed++;
+  console.error('prerender FAIL 404:', err);
+}
+
 for (const route of routes) {
   try {
     const { html, helmet } = await render(route);

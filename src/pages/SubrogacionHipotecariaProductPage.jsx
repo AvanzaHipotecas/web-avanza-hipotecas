@@ -105,7 +105,7 @@ const SubrogacionHipotecariaProductPage = () => {
   const ventajas = [
     { icon: TrendingDown, title: 'Reduce tu cuota mensual', desc: 'Una bajada del tipo de interés puede suponer cientos de euros de ahorro al mes durante años.' },
     { icon: Star, title: 'Comparamos +20 entidades', desc: 'Accedemos a condiciones que las entidades no publican abiertamente y negociamos en tu nombre.' },
-    { icon: Shield, title: 'Solo pagas la tasación', desc: 'Desde 2019, los gastos notariales y registrales los asume el banco que recibe tu hipoteca.' },
+    { icon: Shield, title: 'Costes reducidos', desc: 'Desde 2019, la notaría y el registro los paga el banco que recibe tu hipoteca. Tú pagas la tasación y, si tu contrato la prevé, una posible comisión de subrogación.' },
     { icon: RefreshCw, title: 'De variable a fija', desc: 'Aprovecha el proceso para ganar estabilidad en tus pagos y olvidarte de las subidas del euríbor.' },
     { icon: Clock, title: 'Sin interrupciones en tus pagos', desc: 'El préstamo continúa con normalidad durante todo el proceso; solo cambia la entidad que lo gestiona.' },
     { icon: FileText, title: 'Estudio gratuito', desc: 'Analizamos si la subrogación te compensa sin coste y sin ningún compromiso de tu parte.' },
@@ -126,7 +126,7 @@ const SubrogacionHipotecariaProductPage = () => {
     },
     {
       question: '¿Cuánto tarda el proceso de subrogación?',
-      answer: 'Entre 4 y 8 semanas habitualmente, incluyendo la tasación, la notificación al banco actual y su período de enervación de 15 días. Si el banco destino acepta y tu banco actual no iguala la oferta en ese plazo, se formaliza la firma ante notario.',
+      answer: 'Entre 4 y 8 semanas habitualmente, incluyendo la tasación, la notificación al banco actual y su período de enervación de 15 días naturales. Si el banco destino acepta y tu banco actual no iguala la oferta en ese plazo, se formaliza la firma ante notario.',
     },
     {
       question: '¿Qué costes tiene la subrogación para el cliente?',
@@ -134,7 +134,7 @@ const SubrogacionHipotecariaProductPage = () => {
     },
     {
       question: '¿Puede el banco actual negarse a la subrogación?',
-      answer: 'No puede impedirla, pero tiene derecho de enervación: una vez recibida la oferta del banco destino, dispone de 15 días para igualarla o mejorarla. Si lo hace y tú la aceptas, la hipoteca permanece en el mismo banco con mejores condiciones. Si no actúa o no iguala la oferta, la subrogación sigue adelante.',
+      answer: 'No puede impedirla, pero tiene derecho de enervación: una vez recibida la oferta del banco destino, dispone de 15 días naturales para igualarla o mejorarla. Si lo hace y tú la aceptas, la hipoteca permanece en el mismo banco con mejores condiciones. Si no actúa o no iguala la oferta, la subrogación sigue adelante.',
     },
   ];
 
@@ -460,7 +460,7 @@ const SubrogacionHipotecariaProductPage = () => {
                   <p className="text-xs text-gray-500 mt-0.5 leading-relaxed">Renegocia las condiciones con tu banco actual sin cambiar de entidad</p>
                 </div>
               </Link>
-              <Link to="/blog/subrogacion-hipotecaria" className="bg-white rounded-2xl p-5 flex items-start gap-3 hover:shadow-md transition-shadow border border-gray-100 hover:border-[#2EBFA5]/40 group">
+              <Link to="/blog/subrogacion-hipotecaria-guia-completa" className="bg-white rounded-2xl p-5 flex items-start gap-3 hover:shadow-md transition-shadow border border-gray-100 hover:border-[#2EBFA5]/40 group">
                 <div className="w-10 h-10 bg-[#2EBFA5]/10 rounded-xl flex items-center justify-center flex-shrink-0">
                   <FileText className="w-5 h-5 text-[#2EBFA5]" />
                 </div>

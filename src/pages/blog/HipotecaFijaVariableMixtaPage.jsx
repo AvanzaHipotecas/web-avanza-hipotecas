@@ -15,11 +15,11 @@ const HipotecaFijaVariableMixtaPage = () => {
   const faqs = [
     {
       question: '¿Qué hipoteca es mejor en 2026: fija, variable o mixta?',
-      answer: 'No existe una respuesta universal. Depende de tu perfil, tu tolerancia al riesgo y cuánto tiempo llevarás pagando la hipoteca. Si priorizas la estabilidad y no quieres sorpresas en la cuota, la fija es la opción más segura. Si puedes asumir variaciones en la cuota y confías en que el euríbor se mantendrá moderado, la variable puede ser más barata. La mixta es un término medio: te asegura una cuota fija durante los primeros años y luego entra a tipo variable cuando ya llevas buena parte amortizada.',
+      answer: 'No existe una respuesta universal. Depende de tu perfil, tu tolerancia al riesgo y cuánto tiempo llevarás pagando la hipoteca. Si priorizas la estabilidad y no quieres sorpresas en la cuota, la fija es la opción más segura. Si puedes asumir variaciones en la cuota, la variable puede encajar, sabiendo que el euríbor puede subir o bajar en cada revisión. La mixta es un término medio: te asegura una cuota fija durante los primeros años y luego entra a tipo variable cuando ya llevas buena parte amortizada.',
     },
     {
-      question: '¿Vale la pena firmar una hipoteca fija si el euríbor está bajando en 2026?',
-      answer: 'Sí puede valer la pena, aunque la lógica lleve a pensar lo contrario. Con el euríbor en niveles moderados, los bancos han abaratado los tipos fijos y actualmente ofrecen condiciones competitivas. Además, la hipoteca fija elimina por completo el riesgo de que el euríbor vuelva a subir, como ocurrió en 2022-2023 cuando superó el 4%. Si te dan un tipo fijo razonable y tu horizonte es largo (más de 15 años), la tranquilidad que aporta puede merecer la pena.',
+      question: '¿Vale la pena firmar una hipoteca fija con el euríbor en el 3,3 %?',
+      answer: 'Depende de tu perfil y de las ofertas que consigas. Según el Banco de España, la media mensual del euríbor a 12 meses fue del 3,314 % en noviembre de 2026, frente al 3,239 % de octubre. En una hipoteca variable ese índice se suma al diferencial del banco y se revisa cada 6 o 12 meses, de modo que la cuota puede subir o bajar. La hipoteca fija elimina ese riesgo, como se vio en 2022-2023, cuando el euríbor superó el 4%. Lo recomendable es comparar el tipo fijo y el variable que te ofrezcan en ese momento y valorar si necesitas una cuota que no cambie, sobre todo si tu horizonte es largo (más de 15 años).',
     },
     {
       question: '¿Qué pasa si firmo una hipoteca variable y el euríbor sube mucho?',
@@ -27,7 +27,7 @@ const HipotecaFijaVariableMixtaPage = () => {
     },
     {
       question: '¿Puedo cambiar el tipo de mi hipoteca una vez firmada?',
-      answer: 'Sí. Tienes dos vías: la novación, que es modificar las condiciones con tu banco actual, y la subrogación, que consiste en trasladar la hipoteca a otro banco con mejores condiciones. Ambas opciones te permiten pasar de variable a fijo, de fijo a variable o cambiar cualquier condición del préstamo. Los costes son asumibles —principalmente la tasación en el caso de la subrogación— y el proceso tiene plazos definidos por ley.',
+      answer: 'Sí. Tienes dos vías: la novación, que es modificar las condiciones con tu banco actual, y la subrogación, que consiste en trasladar la hipoteca a otro banco con mejores condiciones. Ambas opciones te permiten pasar de variable a fijo, de fijo a variable o cambiar cualquier condición del préstamo. En la subrogación, los costes son principalmente la tasación y, si tu contrato la prevé, una posible comisión de subrogación; la notaría y el registro los paga el banco nuevo. El proceso tiene plazos definidos por ley.',
     },
   ];
 
@@ -45,8 +45,10 @@ const HipotecaFijaVariableMixtaPage = () => {
     { aspecto: 'Cuota mensual', fija: 'Siempre igual', variable: 'Cambia cada 6-12 meses', mixta: 'Fija al inicio, variable después' },
     { aspecto: 'Tipo de interés', fija: 'Fijo durante todo el préstamo', variable: 'Euríbor + diferencial', mixta: 'Fijo (primeros años) + variable (resto)' },
     { aspecto: 'Riesgo de subida', fija: 'Ninguno', variable: 'Alto si el euríbor sube', mixta: 'Bajo al inicio; moderado al final' },
-    { aspecto: 'Tipo inicial habitual (2026)', fija: '~2,0% – 2,4%', variable: 'Euríbor (2,4%) + 0,60–0,90%', mixta: '~1,5% – 1,8% fijo + variable' },
-    { aspecto: 'Cuota más baja al inicio', fija: 'No (suele ser la más alta)', variable: 'Sí (si el euríbor es bajo)', mixta: 'Sí (tipo fijo inicial más bajo)' },
+    { aspecto: 'Cuota inicial', fija: 'Depende del tipo fijo que ofrezca la entidad', variable: 'Depende del euríbor y del diferencial', mixta: 'Depende del tipo fijo inicial que ofrezca la entidad' },
+    { aspecto: 'Ventajas', fija: 'Cuota estable y previsible; ideal para planificar a largo plazo', variable: 'Te beneficias de las bajadas del euríbor', mixta: 'Estabilidad durante el tramo fijo' },
+    { aspecto: 'Inconvenientes', fija: 'No te beneficias de las bajadas del euríbor', variable: 'Cuota incierta: puede subir con el euríbor; más difícil de planificar', mixta: 'Incertidumbre al pasar al tramo variable' },
+    { aspecto: 'Comisión por amortización anticipada', fija: 'El máximo legal es más alto que en la variable', variable: 'El máximo legal es más bajo que en la fija', mixta: 'Según el tramo (fijo o variable) en que estés' },
     { aspecto: 'Ideal para...', fija: 'Perfil conservador, plazo largo', variable: 'Perfil dinámico, plazo corto-medio', mixta: 'Perfil intermedio, plazo medio-largo' },
   ];
 
@@ -86,7 +88,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 <span className="text-white/70 text-sm flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5" /> 10 min de lectura
                 </span>
-                <span className="text-white/70 text-sm">22 mayo 2026</span>
+                <span className="text-white/70 text-sm">Actualizado en diciembre de 2026</span>
               </div>
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight max-w-3xl">
                 Hipoteca fija, variable o mixta en 2026: ¿cuál te conviene?
@@ -118,13 +120,13 @@ const HipotecaFijaVariableMixtaPage = () => {
               {/* ── 1. FIJA ── */}
               <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Hipoteca fija: estabilidad ante todo</h2>
               <p>
-                En una hipoteca a tipo fijo, el interés que pagas no cambia en toda la vida del préstamo. Si firmas al 2,20%, pagarás exactamente el mismo porcentaje el primer mes y el último, independientemente de lo que haga el euríbor o los mercados financieros. Tu cuota mensual es constante desde el primer día hasta que terminas de pagar.
+                En una hipoteca a tipo fijo, el interés que pagas no cambia en toda la vida del préstamo. Si firmas a un tipo fijo determinado, pagarás exactamente ese mismo porcentaje el primer mes y el último, independientemente de lo que haga el euríbor o los mercados financieros. Tu cuota mensual es constante desde el primer día hasta que terminas de pagar.
               </p>
               <p>
                 Este modelo tiene una ventaja evidente: la <strong>previsibilidad total</strong>. Sabes exactamente cuánto vas a pagar cada mes, lo que facilita la planificación económica familiar. No te afectan las subidas de tipos ni los vaivenes del mercado. En los momentos de inestabilidad financiera —como los que vivimos entre 2022 y 2023, cuando el euríbor superó el 4%— los titulares de hipotecas fijas no notaron absolutamente nada en su cuota.
               </p>
               <p>
-                En 2026, las ofertas competitivas de hipoteca fija se mueven entre el <strong>2,0% y el 2,4% TAE</strong> según el perfil del solicitante, niveles históricamente muy atractivos. Y, curiosamente, en el contexto actual la fija puede resultar incluso más barata que la variable, porque el euríbor más el diferencial bancario supera el tipo fijo que algunas entidades ofrecen. Ese coste de la certeza se ha reducido mucho, lo que convierte a la hipoteca fija en una opción especialmente interesante en este momento.
+                Esa previsibilidad tiene una contrapartida: si el euríbor baja, tu cuota no se beneficia. Comparar la oferta fija y la variable que te presenten en el momento de la firma permite saber cuánto cuesta esa certeza en tu caso concreto.
               </p>
 
               <div className="not-prose space-y-3 my-4">
@@ -149,13 +151,13 @@ const HipotecaFijaVariableMixtaPage = () => {
                 La hipoteca variable funciona diferente. Su tipo de interés se compone de dos partes: un <strong>diferencial fijo</strong> (por ejemplo, +0,75%) que fija el banco al contratar, y el <strong>euríbor</strong>, que es el índice de referencia que fluctúa con el mercado. La suma de ambos determina el tipo que pagas en cada período de revisión, que habitualmente es cada 6 o 12 meses.
               </p>
               <p>
-                El euríbor es el tipo al que los bancos europeos se prestan dinero entre sí. Cuando el Banco Central Europeo sube los tipos oficiales para controlar la inflación, el euríbor sube; cuando los baja para estimular la economía, el euríbor baja. Esta dependencia es la clave para entender el riesgo de una hipoteca variable.
+                El euríbor es el tipo al que los bancos europeos se prestan dinero entre sí. Su evolución depende de las condiciones del mercado interbancario europeo y de la política monetaria del Banco Central Europeo (BCE). Esta dependencia es la clave para entender el riesgo de una hipoteca variable.
               </p>
               <p>
                 En épocas de euríbor bajo, la hipoteca variable es claramente la opción más económica. Los años previos a 2022, con el euríbor en negativo, muchos titulares de hipotecas variables pagaban cuotas ridículamente bajas. Pero cuando el euríbor se disparó desde el 0% hasta el 4,16% en apenas 18 meses, muchas familias vieron cómo su cuota mensual subía entre 200 y 400 euros de golpe.
               </p>
               <p>
-                En 2026, con el euríbor en torno al 2,3–2,4%, la hipoteca variable parte de un tipo efectivo de alrededor del <strong>3,0–3,3%</strong> (euríbor más el diferencial bancario). Esto significa que, en el escenario actual, la cuota inicial de una variable puede ser más alta que la de una hipoteca fija competitiva. La apuesta de la variable es que el euríbor siga bajando y la cuota se reduzca en futuras revisiones, pero hay que asumir que eso podría no ocurrir —o incluso que el euríbor suba de nuevo.
+                Según el Banco de España, la media mensual del euríbor a 12 meses en noviembre de 2026 fue del <strong>3,314 %</strong>. Con un diferencial de, por ejemplo, +0,75 %, el tipo efectivo resultante sería del 4,064 %. En cada revisión, la cuota se recalcula con el euríbor que corresponda en ese momento: puede bajar si el índice baja y subir si sube. Por eso conviene valorar si tu presupuesto podría asumir una subida de cuota.
               </p>
 
               <div className="not-prose space-y-3 my-4">
@@ -163,7 +165,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 {[
                   'Tienes capacidad financiera para absorber posibles subidas de cuota',
                   'El plazo de la hipoteca es corto o medio (menos de 15 años)',
-                  'Crees que el euríbor se mantendrá moderado o seguirá bajando',
+                  'Aceptas que el euríbor puede subir o bajar en cada revisión sin que tu economía se resienta',
                   'Tienes previsto amortizar capital anticipadamente de forma periódica',
                   'Prefieres pagar menos al inicio aunque asumas algo de incertidumbre',
                 ].map((item, i) => (
@@ -183,7 +185,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 Esta estructura tiene una lógica financiera clara: los primeros años de una hipoteca son los de mayor exposición al riesgo, porque el capital pendiente es elevado y la parte de intereses en cada cuota representa una proporción muy alta del pago total. Al fijar el tipo durante esa etapa inicial, se elimina el riesgo en el momento más crítico. Cuando el préstamo entra en la fase variable, el capital pendiente ya es menor y las oscilaciones del euríbor tienen un impacto más limitado en la cuota.
               </p>
               <p>
-                El tipo fijo inicial de una hipoteca mixta suele ser <strong>más bajo que el de una hipoteca fija pura</strong>, lo que la convierte en la opción con la cuota más baja al inicio. Algunas entidades ofrecen primeros diez años por debajo del 1,8%, combinado con un diferencial variable posterior muy ajustado.
+                El tipo fijo inicial de una hipoteca mixta puede ser <strong>más bajo que el de una hipoteca fija pura</strong>, lo que puede traducirse en una cuota inicial menor. Conviene comparar ambas ofertas en el momento de la firma.
               </p>
               <p>
                 El inconveniente: si el euríbor vuelve a subir significativamente al final del período fijo, la cuota variable puede resultar más alta de lo esperado. Por eso es importante valorar bien el plazo del tramo fijo y la proyección del diferencial antes de firmar.
@@ -214,29 +216,26 @@ const HipotecaFijaVariableMixtaPage = () => {
               </div>
 
               {/* ── 5. EURÍBOR 2026 ── */}
-              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">El euríbor en 2026: ¿dónde está y qué se espera?</h2>
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">El euríbor en 2026: dónde está</h2>
               <p>
-                Para tomar la decisión correcta entre hipoteca variable y las alternativas, es fundamental entender dónde está el euríbor ahora y qué perspectiva tiene a medio plazo.
+                Para elegir entre una hipoteca variable y las alternativas conviene conocer en qué nivel está el euríbor, porque es el índice que se suma al diferencial del banco en una hipoteca variable.
               </p>
               <p>
-                Tras alcanzar su máximo histórico reciente en el 4,16% en octubre de 2023, el euríbor ha protagonizado una caída sostenida a lo largo de 2024 y 2025 como respuesta a las sucesivas bajadas de tipos del Banco Central Europeo. En mayo de 2026, el euríbor a 12 meses se sitúa en torno al <strong>2,3–2,4%</strong>, niveles que no se veían desde principios de 2022.
+                Según el Banco de España, la media mensual del euríbor a 12 meses fue del <strong>3,314 %</strong> en noviembre de 2026, frente al 3,239 % de octubre. Como referencia histórica, el euríbor a 12 meses alcanzó el 4,16% en octubre de 2023.
               </p>
               <p>
-                Las perspectivas son de relativa estabilidad. El BCE ha dado señales de que el ciclo de bajadas de tipos está tocando fondo, aunque no descarta ajustes adicionales si la inflación de la zona euro sigue controlada. Los mercados anticipan que el euríbor se mantendrá en un rango de entre el 2,0% y el 2,5% durante los próximos 12 a 18 meses, sin grandes movimientos bruscos en ninguna dirección.
-              </p>
-              <p>
-                Este escenario tiene una lectura para cada modalidad hipotecaria. Para la <strong>variable</strong>: las condiciones actuales son mejores que hace dos años, pero el euríbor podría subir de nuevo si hay un repunte inflacionista o un cambio de política monetaria. Para la <strong>fija</strong>: los bancos han abaratado sus ofertas fijas aprovechando la bajada del euríbor, lo que la convierte en una opción más competitiva que en 2022-2023. Para la <strong>mixta</strong>: el contexto es especialmente favorable, ya que el tramo fijo inicial se puede conseguir a un tipo atractivo.
+                Este artículo no incluye previsiones sobre su evolución. Lo útil es valorar qué pasaría con tu cuota si el índice subiera o bajara. En una <strong>variable</strong>, la cuota se actualiza en cada revisión con el euríbor de ese momento. En una <strong>fija</strong>, la cuota no depende del euríbor. En una <strong>mixta</strong>, no depende de él durante el tramo fijo y sí a partir de la primera revisión posterior.
               </p>
 
               {/* ── 6. EJEMPLO REAL ── */}
-              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Ejemplo real: el mismo cliente con las tres hipotecas</h2>
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Ejemplo ilustrativo: la misma hipoteca con las tres modalidades</h2>
               <p>
-                María tiene 35 años y quiere comprar una vivienda de 250.000€. El banco financia el 80% del valor, por lo que necesita una hipoteca de 200.000€ a 25 años. Tiene un perfil solvente: ingresos estables, contrato indefinido y sin deudas. Le presentamos las condiciones actuales del mercado para las tres modalidades:
+                Imaginemos una persona que quiere comprar una vivienda de 250.000 €. La entidad financia el 80% del valor, por lo que necesita una hipoteca de 200.000 € a 25 años, con ingresos estables, contrato indefinido y sin deudas. Los tipos fijo y mixto de la tabla son supuestos para ilustrar cómo cambia la cuota y no corresponden a ninguna oferta. El tipo variable parte del euríbor a 12 meses de noviembre de 2026 (3,314 %) más un diferencial supuesto del 0,75 %.
               </p>
 
               <div className="not-prose bg-white border border-gray-200 rounded-2xl overflow-hidden my-4">
                 <div className="bg-[#1A3C40] text-white px-6 py-4">
-                  <p className="font-bold">María: 200.000€ a 25 años (cifras orientativas, mayo 2026)</p>
+                  <p className="font-bold">Ejemplo ilustrativo: 200.000 € a 25 años (tipos supuestos)</p>
                 </div>
                 <div className="divide-y divide-gray-100">
                   {[
@@ -244,10 +243,10 @@ const HipotecaFijaVariableMixtaPage = () => {
                       tipo: 'Hipoteca fija',
                       color: 'bg-blue-50',
                       items: [
-                        { label: 'Tipo de interés', value: '2,20% fijo' },
-                        { label: 'Cuota mensual', value: '870 €/mes', highlight: true },
-                        { label: 'Cuota en 5 años', value: '870 €/mes (siempre igual)' },
-                        { label: 'Intereses totales estimados', value: '~61.000 €' },
+                        { label: 'Tipo de interés (supuesto)', value: '3,50% fijo' },
+                        { label: 'Cuota mensual', value: '1.001 €/mes', highlight: true },
+                        { label: 'Cuota en 5 años', value: '1.001 €/mes (siempre igual)' },
+                        { label: 'Intereses totales estimados', value: '~100.400 €' },
                         { label: 'Riesgo de subida', value: 'Ninguno' },
                       ],
                     },
@@ -255,21 +254,21 @@ const HipotecaFijaVariableMixtaPage = () => {
                       tipo: 'Hipoteca variable',
                       color: 'bg-amber-50',
                       items: [
-                        { label: 'Tipo de interés', value: 'Euríbor (2,40%) + 0,75% = 3,15%' },
-                        { label: 'Cuota mensual inicial', value: '960 €/mes', highlight: true },
-                        { label: 'Cuota si euríbor sube a 3,5%', value: '~1.080 €/mes (+120€)' },
-                        { label: 'Cuota si euríbor baja a 1,5%', value: '~870 €/mes (igual que la fija)' },
-                        { label: 'Riesgo de subida', value: 'Moderado-alto' },
+                        { label: 'Tipo de interés', value: 'Euríbor (3,314%) + 0,75% = 4,064%' },
+                        { label: 'Cuota mensual inicial', value: '1.063 €/mes', highlight: true },
+                        { label: 'Cuota si el euríbor sube 1 punto', value: '~1.177 €/mes (+114 €)' },
+                        { label: 'Cuota si el euríbor baja 1 punto', value: '~955 €/mes (−108 €)' },
+                        { label: 'Riesgo de subida', value: 'Depende de la evolución del euríbor' },
                       ],
                     },
                     {
                       tipo: 'Hipoteca mixta',
                       color: 'bg-[#2EBFA5]/5',
                       items: [
-                        { label: 'Tipo fijo (primeros 10 años)', value: '1,70%' },
-                        { label: 'Cuota primeros 10 años', value: '820 €/mes', highlight: true },
-                        { label: 'Tipo variable (años 11-25)', value: 'Euríbor + 0,80% (según mercado)' },
-                        { label: 'Ahorro vs. fija (10 años)', value: '~6.000 €' },
+                        { label: 'Tipo fijo (primeros 10 años, supuesto)', value: '3,00%' },
+                        { label: 'Cuota primeros 10 años', value: '948 €/mes', highlight: true },
+                        { label: 'Tipo variable (años 11-25)', value: 'Euríbor + diferencial (según el mercado en ese momento)' },
+                        { label: 'Diferencia vs. fija (10 años)', value: '~6.300 € menos' },
                         { label: 'Riesgo de subida', value: 'Bajo al inicio; moderado al final' },
                       ],
                     },
@@ -290,10 +289,10 @@ const HipotecaFijaVariableMixtaPage = () => {
               </div>
 
               <p>
-                El ejemplo de María ilustra una realidad poco intuitiva del mercado en 2026: la hipoteca variable es, hoy, la más cara de las tres opciones al inicio, porque el euríbor más el diferencial supera los tipos fijos disponibles. La mixta es la que ofrece la cuota más baja durante los primeros diez años (820€/mes), con un ahorro de unos 6.000€ frente a la fija en ese período. Y la fija, pese a no ser la más barata, ofrece la mayor certeza con una cuota que jamás cambiará.
+                El ejemplo muestra cómo cambia la cuota según la modalidad y los tipos aplicados: la fija mantiene la misma cuota durante todo el préstamo, la variable la modifica en cada revisión y la mixta la mantiene durante el tramo fijo. Con otros tipos, el resultado sería distinto.
               </p>
               <p>
-                ¿Cuál es la decisión correcta para María? Depende de su tolerancia al riesgo, sus planes a largo plazo y su capacidad de absorber variaciones. Por eso en Avanza Hipotecas no damos una respuesta estándar: analizamos cada caso individualmente y buscamos las mejores condiciones en función del perfil real de cada cliente. También puedes usar nuestro <Link to="/simulador" className="text-[#2EBFA5] font-medium hover:underline">simulador de hipoteca</Link> para hacerte una idea rápida de las cuotas.
+                ¿Cuál es la decisión correcta? Depende de tu tolerancia al riesgo, tus planes a largo plazo y tu capacidad de absorber variaciones. Por eso en Avanza Hipotecas no damos una respuesta estándar: analizamos cada caso individualmente y buscamos las mejores condiciones en función del perfil real de cada cliente. También puedes usar nuestro <Link to="/simulador" className="text-[#2EBFA5] font-medium hover:underline">simulador de hipoteca</Link> para hacerte una idea rápida de las cuotas.
               </p>
 
               {/* ── 7. Y SI ME EQUIVOCO ── */}
@@ -340,7 +339,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 Esto aplica igualmente a las tres modalidades de hipoteca. Si quieres la mejor hipoteca fija del mercado, la mejor variable con el diferencial más bajo, o la mixta con el período fijo más largo a un tipo competitivo, nosotros buscamos la opción concreta que mejor encaja con tu situación.
               </p>
               <p>
-                Además, no cobramos nada al cliente. Nuestros honorarios los paga la entidad financiera cuando se formaliza la hipoteca, lo que significa que obtienes asesoramiento experto y acceso a las mejores condiciones del mercado sin coste adicional. También puedes iniciar el proceso usando nuestra <Link to="/hipoteca-100" className="text-[#2EBFA5] font-medium hover:underline">página de hipotecas con financiación hasta el 100%</Link> si buscas opciones de financiación total.
+                Además, no cobramos nada al cliente. Nuestros honorarios los paga la entidad financiera cuando se formaliza la hipoteca, lo que significa que obtienes un estudio sin coste y acceso a las mejores condiciones del mercado. También puedes iniciar el proceso usando nuestra <Link to="/hipoteca-100" className="text-[#2EBFA5] font-medium hover:underline">página de hipotecas con financiación hasta el 100%</Link> si buscas opciones de financiación total.
               </p>
 
               {/* ── FAQ ── */}

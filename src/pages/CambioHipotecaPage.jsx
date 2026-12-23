@@ -462,7 +462,7 @@ const CambioHipotecaPage = () => {
                   <p className="text-xs text-gray-500 mt-0.5 leading-relaxed">Financia el 100% del precio de compraventa sin ahorros previos</p>
                 </div>
               </Link>
-              <Link to="/blog/subrogacion-hipotecaria" className="bg-white rounded-2xl p-5 flex items-start gap-3 hover:shadow-md transition-shadow border border-gray-100 hover:border-[#2EBFA5]/40 group">
+              <Link to="/blog/subrogacion-hipotecaria-guia-completa" className="bg-white rounded-2xl p-5 flex items-start gap-3 hover:shadow-md transition-shadow border border-gray-100 hover:border-[#2EBFA5]/40 group">
                 <div className="w-10 h-10 bg-[#2EBFA5]/10 rounded-xl flex items-center justify-center flex-shrink-0">
                   <FileText className="w-5 h-5 text-[#2EBFA5]" />
                 </div>

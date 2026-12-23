@@ -190,7 +190,7 @@ const CambioHipotecaPage = () => {
                 className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
               >
                 <Button onClick={scrollToContact} className="bg-[#1A3C40] hover:bg-[#122c30] text-white font-semibold px-8 py-4 rounded-lg text-lg flex items-center justify-center group">
-                  Mejorar mi hipoteca gratis
+                  Analizar mi hipoteca gratis
                   <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
                 <Button variant="outline" className="border-2 border-[#1A3C40] text-[#1A3C40] hover:bg-[#1A3C40] hover:text-white px-8 py-4 rounded-lg text-lg" onClick={() => window.location.href = '/simulador'}>
@@ -323,7 +323,7 @@ const CambioHipotecaPage = () => {
             <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mt-10 bg-[#2EBFA5]/10 border border-[#2EBFA5]/30 rounded-2xl p-6 text-center">
               <p className="text-[#1A3C40] font-semibold text-lg">¿Tu banco ya lleva años sin ofrecerte nada mejor?</p>
               <p className="text-gray-600 mt-2 mb-4">Eso cambia cuando negocia con alguien que sabe lo que ofrece el mercado. Cuéntanos tu caso.</p>
-              <Button onClick={scrollToContact} className="bg-[#1A3C40] hover:bg-[#122c30] text-white px-8 py-3 rounded-lg font-semibold">Mejorar mi hipoteca gratis</Button>
+              <Button onClick={scrollToContact} className="bg-[#1A3C40] hover:bg-[#122c30] text-white px-8 py-3 rounded-lg font-semibold">Analizar mi hipoteca gratis</Button>
             </motion.div>
           </div>
         </div>

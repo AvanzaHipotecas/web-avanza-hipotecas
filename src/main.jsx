@@ -6,10 +6,18 @@ import '@/index.css';
 
 history.scrollRestoration = 'manual';
 
-ReactDOM.createRoot(document.getElementById('root')).render(
-  <>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
-  </>
+const app = (
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
 );
+
+const root = document.getElementById('root');
+
+// Si la página viene prerenderizada, React "hidrata" el HTML existente.
+// Si no (por ejemplo en `npm run dev`), lo monta desde cero como siempre.
+if (root.hasChildNodes()) {
+  ReactDOM.hydrateRoot(root, app);
+} else {
+  ReactDOM.createRoot(root).render(app);
+}

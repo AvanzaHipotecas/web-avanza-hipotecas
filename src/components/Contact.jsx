@@ -128,8 +128,8 @@ const Contact = () => {
   };
 
   return (
-    <section id="contacto" className="section-padding bg-white">
-      <div className="container mx-auto px-4">
+    <section id="contacto" className="py-20 md:py-28 bg-white overflow-x-clip">
+      <div className="container mx-auto px-4 lg:px-8 xl:px-12">
         <motion.div initial={{
         opacity: 0,
         y: 30
@@ -139,16 +139,16 @@ const Contact = () => {
       }} viewport={{
         once: true
       }} className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#1A3C40] mb-6">
+          <h2 className="font-display text-4xl md:text-5xl font-bold text-[#10333A] mb-6">
             Obtén tu propuesta
-            <span className="text-[#2EBFA5] block">personalizada</span>
+            <span className="text-[#1F9C87] block">personalizada</span>
           </h2>
-          <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+          <p className="text-xl text-[#4F6B70] max-w-3xl mx-auto">
             Completa el formulario y nuestros expertos te contactarán en menos de 24 horas
           </p>
         </motion.div>
 
-        <div className="max-w-6xl mx-auto">
+        <div className="mx-auto">
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Formulario */}
             <motion.div initial={{
@@ -159,22 +159,22 @@ const Contact = () => {
             x: 0
           }} viewport={{
             once: true
-          }} className="bg-[#E9ECEF] rounded-2xl p-8">
+          }} className="bg-[#EEF7F5] rounded-[28px] p-8">
               <div className="flex items-center mb-6">
-                <Send className="w-8 h-8 text-[#1A3C40] mr-3" />
-                <h3 className="text-2xl font-bold text-[#1A3C40]">Solicita tu consulta gratuita</h3>
+                <Send className="w-8 h-8 text-[#10333A] mr-3" />
+                <h3 className="font-display text-2xl font-bold text-[#10333A]">Solicita tu consulta gratuita</h3>
               </div>
 
               <form ref={formRef} onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
-                    <Label htmlFor="name" className="text-gray-700 font-medium">
+                    <Label htmlFor="name" className="text-[#4F6B70] font-medium">
                       Nombre completo *
                     </Label>
                     <Input id="name" name="name" type="text" required value={formData.name} onChange={handleInputChange} className="mt-2" placeholder="Tu nombre completo" />
                   </div>
                   <div>
-                    <Label htmlFor="phone" className="text-gray-700 font-medium">
+                    <Label htmlFor="phone" className="text-[#4F6B70] font-medium">
                       Teléfono *
                     </Label>
                     <Input id="phone" name="phone" type="tel" required value={formData.phone} onChange={handleInputChange} className="mt-2" placeholder="600 123 456" />
@@ -182,7 +182,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <Label htmlFor="email" className="text-gray-700 font-medium">
+                  <Label htmlFor="email" className="text-[#4F6B70] font-medium">
                     Email *
                   </Label>
                   <Input id="email" name="email" type="email" required value={formData.email} onChange={handleInputChange} className="mt-2" placeholder="tu@email.com" />
@@ -190,13 +190,13 @@ const Contact = () => {
 
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
-                    <Label htmlFor="propertyValue" className="text-gray-700 font-medium">
+                    <Label htmlFor="propertyValue" className="text-[#4F6B70] font-medium">
                       Valor de la propiedad (€)
                     </Label>
                     <Input id="propertyValue" name="propertyValue" type="number" value={formData.propertyValue} onChange={handleInputChange} className="mt-2" placeholder="300000" />
                   </div>
                   <div>
-                    <Label htmlFor="mortgageType" className="text-gray-700 font-medium">
+                    <Label htmlFor="mortgageType" className="text-[#4F6B70] font-medium">
                       Tipo de hipoteca
                     </Label>
                     <Select id="mortgageType" name="mortgageType" value={formData.mortgageType} onChange={handleInputChange} className="mt-2">
@@ -215,7 +215,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <Label htmlFor="currentSituation" className="text-gray-700 font-medium">
+                  <Label htmlFor="currentSituation" className="text-[#4F6B70] font-medium">
                     Situación laboral
                   </Label>
                   <Select id="currentSituation" name="currentSituation" value={formData.currentSituation} onChange={handleInputChange} className="mt-2">
@@ -231,7 +231,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <Label htmlFor="message" className="text-gray-700 font-medium">
+                  <Label htmlFor="message" className="text-[#4F6B70] font-medium">
                     Cuéntanos tu caso
                   </Label>
                   <Textarea id="message" name="message" value={formData.message} onChange={handleInputChange} className="mt-2" placeholder="Describe tu situación, necesidades específicas, plazos, etc." />
@@ -245,11 +245,11 @@ const Contact = () => {
                       name="privacy"
                       checked={formData.privacy}
                       onChange={handleInputChange}
-                      className="mt-1 w-4 h-4 accent-[#1A3C40] border-gray-300 rounded focus:ring-[#2EBFA5] flex-shrink-0"
+                      className="mt-1 w-4 h-4 accent-[#10333A] border-gray-300 rounded focus:ring-[#35E0C0] flex-shrink-0"
                     />
-                    <Label htmlFor="privacy" className="text-sm text-gray-600 leading-relaxed cursor-pointer">
+                    <Label htmlFor="privacy" className="text-sm text-[#4F6B70] leading-relaxed cursor-pointer">
                       He leído y acepto la{' '}
-                      <a href="/politica-privacidad" target="_blank" rel="noopener noreferrer" className="text-[#1A3C40] font-medium hover:underline">
+                      <a href="/politica-privacidad" target="_blank" rel="noopener noreferrer" className="text-[#10333A] font-medium hover:underline">
                         Política de Privacidad
                       </a>{' '}
                       <span className="text-red-500">*</span>
@@ -262,15 +262,15 @@ const Contact = () => {
                       name="marketing"
                       checked={formData.marketing}
                       onChange={handleInputChange}
-                      className="mt-1 w-4 h-4 accent-[#1A3C40] border-gray-300 rounded focus:ring-[#2EBFA5] flex-shrink-0"
+                      className="mt-1 w-4 h-4 accent-[#10333A] border-gray-300 rounded focus:ring-[#35E0C0] flex-shrink-0"
                     />
-                    <Label htmlFor="marketing" className="text-sm text-gray-600 leading-relaxed cursor-pointer">
+                    <Label htmlFor="marketing" className="text-sm text-[#4F6B70] leading-relaxed cursor-pointer">
                       Acepto recibir información sobre hipotecas, consejos y comunicaciones comerciales de Avanza Consulting Hipotecario SL
                     </Label>
                   </div>
                 </div>
 
-                <Button type="submit" disabled={isSubmitting} className="btn-primary w-full text-base sm:text-lg text-white py-5 sm:py-4 font-semibold">
+                <Button type="submit" disabled={isSubmitting} className="btn-primary rounded-full w-full text-base sm:text-lg text-white py-5 sm:py-4 font-semibold">
                   {isSubmitting ? (
                     'Enviando...'
                   ) : (
@@ -301,70 +301,70 @@ const Contact = () => {
           }} viewport={{
             once: true
           }} className="space-y-8">
-              <div className="bg-[#1A3C40] text-white rounded-2xl p-8">
-                <h3 className="text-2xl font-bold mb-6">¿Prefieres llamarnos?</h3>
+              <div className="bg-[#10333A] text-white rounded-[28px] p-8">
+                <h3 className="font-display text-2xl font-bold mb-6">¿Prefieres llamarnos?</h3>
                 
                 <div className="space-y-6">
                   <div className="flex items-center">
-                    <Phone className="w-6 h-6 mr-4 text-[#2EBFA5]" />
+                    <Phone className="w-6 h-6 mr-4 text-[#35E0C0]" />
                     <div>
                       <div className="font-semibold">Teléfono de contacto</div>
-                      <div className="text-gray-300">624 810 190</div>
+                      <div className="text-[#CFE3E0]">624 810 190</div>
                     </div>
                   </div>
                   
                   <div className="flex items-center">
-                    <Mail className="w-6 h-6 mr-4 text-[#2EBFA5]" />
+                    <Mail className="w-6 h-6 mr-4 text-[#35E0C0]" />
                     <div>
                       <div className="font-semibold">Email</div>
-                      <div className="text-gray-300">contacto@avanzahipotecas.es</div>
+                      <div className="text-[#CFE3E0]">contacto@avanzahipotecas.es</div>
                     </div>
                   </div>
                   
                   <div className="flex items-start">
-                    <Clock className="w-6 h-6 mr-4 text-[#2EBFA5] mt-1 flex-shrink-0" />
+                    <Clock className="w-6 h-6 mr-4 text-[#35E0C0] mt-1 flex-shrink-0" />
                     <div>
                       <div className="font-semibold">Horario de atención</div>
-                      <div className="text-gray-300">Lunes a Jueves: 9:00h - 14:00h y 16:00h - 19:00h</div>
-                      <div className="text-gray-300">Viernes: 8:00h - 14:00h</div>
+                      <div className="text-[#CFE3E0]">Lunes a Jueves: 9:00h - 14:00h y 16:00h - 19:00h</div>
+                      <div className="text-[#CFE3E0]">Viernes: 8:00h - 14:00h</div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div className="bg-[#E9ECEF] rounded-2xl p-8">
-                <h4 className="text-xl font-bold text-[#1A3C40] mb-4">¿Qué ocurre después?</h4>
+              <div className="bg-[#EEF7F5] rounded-[28px] p-8">
+                <h4 className="text-xl font-bold text-[#10333A] mb-4">¿Qué ocurre después?</h4>
                 
                 <div className="space-y-4">
                   <div className="flex items-start">
-                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">1</div>
+                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#35E0C0] text-[#10333A] rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">1</div>
                     <div>
-                      <div className="font-semibold text-[#1A3C40]">Análisis de tu perfil</div>
-                      <div className="text-gray-600 text-sm">Estudiamos tu situación financiera y necesidades específicas</div>
+                      <div className="font-semibold text-[#10333A]">Análisis de tu perfil</div>
+                      <div className="text-[#4F6B70] text-sm">Estudiamos tu situación financiera y necesidades específicas</div>
                     </div>
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">2</div>
+                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#35E0C0] text-[#10333A] rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">2</div>
                     <div>
-                      <div className="font-semibold text-[#1A3C40]">Búsqueda personalizada</div>
-                      <div className="text-gray-600 text-sm">Comparamos ofertas entre más de 20 bancos</div>
+                      <div className="font-semibold text-[#10333A]">Búsqueda personalizada</div>
+                      <div className="text-[#4F6B70] text-sm">Comparamos ofertas entre más de 20 bancos</div>
                     </div>
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">3</div>
+                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#35E0C0] text-[#10333A] rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">3</div>
                     <div>
-                      <div className="font-semibold text-[#1A3C40]">Presentación de opciones</div>
-                      <div className="text-gray-600 text-sm">Te presentamos las mejores ofertas adaptadas a tu caso</div>
+                      <div className="font-semibold text-[#10333A]">Presentación de opciones</div>
+                      <div className="text-[#4F6B70] text-sm">Te presentamos las mejores ofertas adaptadas a tu caso</div>
                     </div>
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">4</div>
+                    <div className="w-8 h-8 min-w-8 min-h-8 bg-[#35E0C0] text-[#10333A] rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">4</div>
                     <div>
-                      <div className="font-semibold text-[#1A3C40]">Gestión completa</div>
-                      <div className="text-gray-600 text-sm">Nos encargamos de toda la tramitación hasta la firma</div>
+                      <div className="font-semibold text-[#10333A]">Gestión completa</div>
+                      <div className="text-[#4F6B70] text-sm">Nos encargamos de toda la tramitación hasta la firma</div>
                     </div>
                   </div>
                 </div>

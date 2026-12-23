@@ -1,128 +1,242 @@
-import React from 'react';
-    import { motion } from 'framer-motion';
-    import { useNavigate } from 'react-router-dom';
-    import { ArrowRight, TrendingUp } from 'lucide-react';
-    import { Button } from '@/components/ui/button';
+import React, { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { Home, Building2, RefreshCw, Hammer } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { useToast } from '@/components/ui/use-toast';
 
-    const Hero = () => {
-      const navigate = useNavigate();
+// Mismo destino que el formulario de contacto (Contact.jsx)
+const WEBHOOK_URL = 'https://n8n.srv993017.hstgr.cloud/webhook/093ba8d6-0bed-4cb3-ac20-a4c7f3952963';
 
-      const highlights = [
-        'Financiación hasta el 100%',
-        'Estudio gratuito y sin compromiso',
-        'Respondemos en menos de 24 horas',
-      ];
+const operationOptions = [
+  { value: 'Mi primera casa', icon: Home },
+  { value: 'Segunda vivienda', icon: Building2 },
+  { value: 'Mejorar mi hipoteca', icon: RefreshCw },
+  { value: 'Comprar y reformar', icon: Hammer },
+];
 
-      const handleContactClick = () => {
-        const contactSection = document.getElementById('contacto');
-        if (contactSection) {
-          contactSection.scrollIntoView({ behavior: 'smooth' });
-        } else {
-          navigate('/#contacto');
-        }
-      };
+const emptyForm = {
+  operationType: '',
+  propertyValue: '',
+  savings: '',
+  name: '',
+  phone: '',
+  email: '',
+  privacy: false,
+  marketing: false,
+};
 
-      return (
-        <section
-          id="inicio"
-          className="relative overflow-hidden bg-white pt-24 pb-12 lg:min-h-screen lg:flex lg:items-center lg:pt-24 lg:pb-0"
-        >
-          <div className="absolute inset-0 bg-grid-slate-100 [mask-image:linear-gradient(to_bottom,white,transparent)]"></div>
-          <div className="container mx-auto px-4 py-6 lg:py-20 relative z-10">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <motion.div
-                initial={{ opacity: 0, x: -50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8 }}
-                className="text-center lg:text-left"
-              >
-                <motion.h1
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.2 }}
-                  className="text-4xl md:text-6xl font-bold leading-tight mb-6 text-[#1A3C40]"
-                >
-                  Encontramos y negociamos<span className="block text-[#2EBFA5]">la mejor hipoteca para ti</span>
-                </motion.h1>
-                <motion.p
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.4 }}
-                  className="text-xl md:text-2xl mb-8 text-gray-600"
-                >
-                  Negociamos con más de 20 bancos para conseguirte la mejor hipoteca. Sin complicaciones, sin perder tiempo y con un experto a tu lado desde el primer día.
-                </motion.p>
+const fieldClass = 'h-11 rounded-xl text-sm border-[#10333A]/20 focus-visible:ring-[#1F9C87]';
+const labelClass = 'text-xs font-semibold text-[#10333A] mb-1 block';
 
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.6 }}
-                  className="flex flex-col sm:flex-row gap-4 mb-8 justify-center lg:justify-start"
-                >
-                  <Button
-                    className="bg-[#1A3C40] hover:bg-[#122c30] text-white font-semibold px-8 py-4 rounded-lg text-lg flex items-center justify-center group"
-                    onClick={handleContactClick}
-                  >
-                    Consigue la mejor hipoteca
-                    <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                  </Button>
-                  <Button
-                    variant="outline"
-                    className="border-2 border-[#1A3C40] text-[#1A3C40] hover:bg-[#1A3C40] hover:text-white px-8 py-4 rounded-lg text-lg"
-                    onClick={() => navigate('/simulador')}
-                  >
-                    Simular mi hipoteca
-                  </Button>
-                </motion.div>
-                <motion.div
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: 0.8 }}
-                  className="space-y-3"
-                >
-                  {highlights.map((text, index) => (
-                    <div key={index} className="flex items-center space-x-3 justify-center lg:justify-start">
-                      <span className="text-[#2EBFA5] font-bold text-lg">✓</span>
-                      <span className="text-gray-700 font-medium">{text}</span>
-                    </div>
-                  ))}
-                </motion.div>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, x: 50 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.8 }}
-              >
-                <div className="relative mt-8 lg:mt-0">
-                  <picture>
-                    <source
-                      media="(min-width: 1024px)"
-                      srcSet="https://images.unsplash.com/photo-1581573950452-5a438c5f390f?w=1200&q=75&fm=webp"
-                    />
-                    <img
-                      src="https://images.unsplash.com/photo-1581573950452-5a438c5f390f?w=800&q=75&fm=webp"
-                      alt="Familia feliz en su nuevo hogar"
-                      className="rounded-3xl shadow-2xl w-full h-auto"
-                      width="800"
-                      height="533"
-                      fetchpriority="high"
-                    />
-                  </picture>
-                  <div className="absolute -bottom-8 -left-8 bg-white p-4 rounded-2xl shadow-lg flex items-center space-x-3">
-                    <div className="w-12 h-12 bg-[#2EBFA5] rounded-full flex items-center justify-center">
-                      <TrendingUp className="w-6 h-6 text-white"/>
-                    </div>
-                    <div>
-                      <p className="font-bold text-[#1A3C40]">Ahorro garantizado</p>
-                      <p className="text-sm text-gray-600">Mejores tipos de interés</p>
-                    </div>
-                  </div>
-                </div>
-              </motion.div>
-            </div>
+const buildMessage = (d) => {
+  const fecha = new Date().toLocaleString('es-ES', { timeZone: 'Europe/Madrid', dateStyle: 'short', timeStyle: 'short' });
+  return [
+    'Tipo de operación: ' + (d.operationType || 'No especificado'),
+    'Precio de la vivienda: ' + (d.propertyValue ? d.propertyValue + ' €' : 'No especificado'),
+    'Ahorros: ' + (d.savings ? d.savings + ' €' : 'No especificado'),
+    'Casilla de comunicaciones comerciales: ' + (d.marketing ? 'Sí' : 'No') + ' (' + fecha + ')',
+  ].join(' | ');
+};
+
+const Hero = () => {
+  const [formData, setFormData] = useState(emptyForm);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const { toast } = useToast();
+
+  const handleChange = (e) => {
+    const { name, value, type, checked } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: type === 'checkbox' ? checked : value }));
+  };
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!formData.privacy) {
+      toast({
+        title: 'Error',
+        description: 'Debes aceptar la política de privacidad para continuar.',
+        variant: 'destructive',
+      });
+      return;
+    }
+    setIsSubmitting(true);
+    try {
+      const response = await fetch(WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        // Mismas claves que el formulario de contacto + operationType y savings
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          propertyValue: formData.propertyValue,
+          mortgageType: '',
+          currentSituation: '',
+          message: buildMessage(formData),
+          privacy: formData.privacy,
+          marketing: formData.marketing,
+          operationType: formData.operationType,
+          savings: formData.savings,
+        }),
+      });
+      if (!response.ok) throw new Error('Respuesta no exitosa');
+      toast({
+        title: '¡Consulta enviada con éxito!',
+        description: 'Hemos recibido tus datos. Un experto te contactará en breve.',
+      });
+      setFormData(emptyForm);
+    } catch (error) {
+      console.error('Error al enviar el formulario de portada:', error);
+      toast({
+        title: 'Error al enviar',
+        description: 'Hubo un problema al procesar tu consulta. Por favor, inténtalo de nuevo o contacta directamente con nosotros.',
+        variant: 'destructive',
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  return (
+    <section id="inicio" className="relative bg-white pt-24 pb-12 md:pb-16 lg:pt-[108px] lg:pb-10">
+      <div className="container mx-auto px-4 lg:px-8 xl:px-12 relative z-10">
+        <div style={{ '--hh': 'clamp(800px, calc(98vw - 509px), 1108px)' }} className="relative isolate overflow-hidden rounded-[32px] bg-[#10333A] shadow-xl flex flex-col xl:grid xl:grid-cols-[38%_minmax(0,1fr)_clamp(360px,27%,440px)] xl:items-center xl:gap-0 xl:min-h-[800px] xl:px-12 xl:py-10 2xl:px-16 2xl:py-12">
+          {/* Foto: en móvil/tablet va entre el texto y el formulario; en ordenador es el fondo de todo el bloque */}
+          <div className="order-2 relative xl:order-none xl:absolute xl:inset-0 xl:-z-10">
+            <img
+              src="/portada-pareja.jpg"
+              alt="Pareja sonriente con las llaves de su nueva vivienda"
+              className="block w-full h-auto xl:absolute xl:bottom-0 xl:left-[55%] xl:-translate-x-[55%] xl:w-auto xl:max-w-none xl:h-[var(--hh)]"
+              width="2197"
+              height="1167"
+              fetchpriority="high"
+            />
+            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#10333A] to-transparent xl:hidden" />
           </div>
-        </section>
-      );
-    };
 
-    export default Hero;
+          {/* Texto */}
+          <div className="order-1 px-6 pt-10 pb-4 md:px-12 md:pt-12 text-center xl:text-left xl:p-0 xl:pr-6 xl:col-start-1 xl:max-w-[calc(0.55*(min(100vw,1800px)_-_96px)_-_0.3295*var(--hh)_-_80px)]">
+            <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+              <span className="inline-block rounded-full bg-[#35E0C0] text-[#10333A] text-xs sm:text-sm font-bold px-4 py-1.5 mb-5">
+                Un experto a tu lado · Desde el primer día
+              </span>
+            </motion.div>
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.2 }}
+              className="text-4xl md:text-6xl xl:text-[2.6rem] 2xl:text-6xl [text-wrap:balance] font-display font-bold leading-tight mb-5 text-white"
+            >
+              Encontramos y negociamos<span className="block text-[#35E0C0]">la mejor hipoteca para ti</span>
+            </motion.h1>
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.4 }}
+              className="text-lg md:text-xl xl:text-base 2xl:text-xl mb-5 text-[#D5E7E4] max-w-3xl mx-auto xl:mx-0"
+            >
+              Negociamos con más de 20 bancos para conseguirte la mejor hipoteca. Sin complicaciones, sin perder tiempo y con un experto a tu lado desde el primer día.
+            </motion.p>
+            <Link
+              to="/simulador"
+              className="inline-block text-[#35E0C0] underline underline-offset-4 decoration-[#35E0C0]/50 hover:decoration-[#35E0C0] font-medium text-base"
+            >
+              Simular mi hipoteca
+            </Link>
+          </div>
+
+          {/* Formulario */}
+          <div className="order-3 p-4 pt-2 md:px-12 md:pb-12 xl:p-0 xl:col-start-3">
+            <form
+              onSubmit={handleSubmit}
+              className="mx-auto w-full max-w-xl xl:max-w-none rounded-[28px] bg-white p-5 sm:p-6 shadow-2xl space-y-4"
+            >
+              <div>
+                <h2 className="font-display text-xl sm:text-2xl font-bold text-[#10333A] leading-tight">Pide tu estudio gratuito</h2>
+                <p className="text-sm text-[#4F6B70] mt-1">Sin compromiso · Respondemos en menos de 24 horas</p>
+              </div>
+
+              <fieldset>
+                <legend className="sr-only">Tipo de operación</legend>
+                <div className="grid grid-cols-2 gap-2">
+                  {operationOptions.map(({ value, icon: Icon }) => (
+                    <label key={value} className="cursor-pointer">
+                      <input
+                        type="radio"
+                        name="operationType"
+                        value={value}
+                        checked={formData.operationType === value}
+                        onChange={handleChange}
+                        className="peer sr-only"
+                      />
+                      <span className="flex h-full flex-col items-center justify-center gap-1.5 rounded-2xl border-2 border-[#10333A]/15 px-2 py-3 text-center text-xs sm:text-[13px] font-semibold leading-tight text-[#10333A] transition-colors hover:border-[#1F9C87] peer-checked:border-[#10333A] peer-checked:bg-[#10333A] peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-[#1F9C87] peer-focus-visible:ring-offset-2">
+                        <Icon className="h-5 w-5" aria-hidden="true" />
+                        {value}
+                      </span>
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+
+              <div className="grid grid-cols-2 gap-3">
+                <div>
+                  <Label htmlFor="hero-propertyValue" className={labelClass}>Precio vivienda</Label>
+                  <Input id="hero-propertyValue" name="propertyValue" type="number" inputMode="numeric" min="0" value={formData.propertyValue} onChange={handleChange} className={fieldClass} placeholder="300000" />
+                </div>
+                <div>
+                  <Label htmlFor="hero-savings" className={labelClass}>Ahorros</Label>
+                  <Input id="hero-savings" name="savings" type="number" inputMode="numeric" min="0" value={formData.savings} onChange={handleChange} className={fieldClass} placeholder="40000" />
+                </div>
+              </div>
+
+              <div>
+                <Label htmlFor="hero-name" className={labelClass}>Nombre</Label>
+                <Input id="hero-name" name="name" type="text" required autoComplete="name" value={formData.name} onChange={handleChange} className={fieldClass} placeholder="Tu nombre" />
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <Label htmlFor="hero-phone" className={labelClass}>Teléfono</Label>
+                  <Input id="hero-phone" name="phone" type="tel" required autoComplete="tel" value={formData.phone} onChange={handleChange} className={fieldClass} placeholder="600 123 456" />
+                </div>
+                <div>
+                  <Label htmlFor="hero-email" className={labelClass}>Email</Label>
+                  <Input id="hero-email" name="email" type="email" required autoComplete="email" pattern="[^\s@]+@[^\s@]+\.[^\s@]{2,}" title="Introduce un email válido, por ejemplo nombre@dominio.com" value={formData.email} onChange={handleChange} className={fieldClass} placeholder="tu@email.com" />
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                <div className="flex items-start gap-2.5">
+                  <input id="hero-privacy" name="privacy" type="checkbox" required checked={formData.privacy} onChange={handleChange} className="mt-0.5 h-4 w-4 flex-shrink-0 accent-[#10333A]" />
+                  <Label htmlFor="hero-privacy" className="text-xs font-normal leading-snug text-[#4F6B70] cursor-pointer">
+                    He leído y acepto la{' '}
+                    <a href="/politica-privacidad" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#10333A] underline">política de privacidad</a>
+                    <span className="text-red-600"> *</span>
+                  </Label>
+                </div>
+                <div className="flex items-start gap-2.5">
+                  <input id="hero-marketing" name="marketing" type="checkbox" checked={formData.marketing} onChange={handleChange} className="mt-0.5 h-4 w-4 flex-shrink-0 accent-[#10333A]" />
+                  <Label htmlFor="hero-marketing" className="text-xs font-normal leading-snug text-[#4F6B70] cursor-pointer">
+                    Quiero recibir de Avanza Consulting Hipotecario SL información sobre hipotecas, consejos y comunicaciones
+                  </Label>
+                </div>
+              </div>
+
+              <Button
+                type="submit"
+                disabled={isSubmitting}
+                className="w-full h-auto rounded-full bg-[#10333A] hover:bg-[#1a4a53] text-white font-bold text-base py-3.5"
+              >
+                {isSubmitting ? 'Enviando...' : 'Quiero mi estudio gratuito'}
+              </Button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;

@@ -207,7 +207,7 @@ const HipotecaAutonomos = () => {
                   'Negociamos el tipo de interés y las condiciones en nombre del cliente, con acceso a ofertas que no están disponibles en las webs comerciales de los bancos',
                   'Evitamos que el cliente acumule solicitudes rechazadas, que pueden perjudicar su historial crediticio',
                   'Gestionamos todo el proceso hasta la firma: documentación, tasación, negociación y coordinación notarial',
-                  'El servicio no tiene coste para el cliente: los honorarios del bróker los abona la entidad que concede la hipoteca',
+                  'El estudio inicial es gratuito y sin compromiso. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.',
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3 bg-[#E9ECEF] rounded-xl px-5 py-3">
                     <CheckCircle className="w-5 h-5 text-[#2EBFA5] flex-shrink-0 mt-0.5" />

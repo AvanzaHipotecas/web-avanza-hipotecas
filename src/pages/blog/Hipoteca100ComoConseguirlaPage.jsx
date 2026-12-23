@@ -242,7 +242,7 @@ const Hipoteca100ComoConseguirlaPage = () => {
                 ))}
               </div>
               <p>
-                El servicio de intermediación hipotecaria no tiene coste para el cliente: Avanza Hipotecas percibe una comisión de la entidad que finalmente concede la hipoteca, únicamente en caso de éxito. El estudio inicial y el análisis de viabilidad son siempre gratuitos y sin ningún compromiso.
+                El estudio inicial es gratuito y sin compromiso. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.
               </p>
 
               <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Hipoteca al 100%: por qué actuar con información y con un asesor marca la diferencia</h2>

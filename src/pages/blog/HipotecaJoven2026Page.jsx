@@ -232,7 +232,7 @@ const HipotecaJoven2026Page = () => {
                 <li><strong>Presentar tu expediente de forma óptima</strong> ante las entidades con más posibilidades de aprobar tu operación específica.</li>
                 <li><strong>Negociar las condiciones en tu nombre</strong>: tipo de interés, comisiones de apertura, vinculaciones y seguros asociados.</li>
                 <li><strong>Ahorrarte tiempo y gestiones</strong>: gestionamos toda la documentación y el proceso hasta la firma, sin que tengas que visitar múltiples oficinas bancarias.</li>
-                <li><strong>Sin coste para ti por el estudio</strong>: el servicio de intermediación se financia a través de la comisión que abona la entidad que finalmente concede la hipoteca.</li>
+                <li><strong>Estudio inicial gratuito y sin compromiso</strong>: antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.</li>
               </ul>
               <p>
                 En Avanza Hipotecas llevamos años ayudando a jóvenes a comprar su primer piso en condiciones que no habrían conseguido negociando directamente con su banco. El primer paso siempre es el mismo: un análisis gratuito de tu caso para decirte qué opciones tienes realmente disponibles según tu situación.

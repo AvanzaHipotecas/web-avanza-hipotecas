@@ -19,11 +19,11 @@ const SubrogacionGuiaCompletaPage = () => {
     },
     {
       question: '¿Cuánto cuesta hacer una subrogación hipotecaria?',
-      answer: 'El principal coste para el cliente es la tasación de la vivienda, habitualmente entre 300 y 450 euros. Los gastos notariales y registrales los asume el banco que recibe la hipoteca desde la Ley Hipotecaria de 2019. También conviene revisar si tu escritura incluye comisión de subrogación, que puede ser del 0% tras los primeros años en hipotecas variables.',
+      answer: 'El principal coste para el cliente es la tasación de la vivienda, habitualmente entre 300 y 450 euros. Los gastos notariales y registrales los asume el banco que recibe la hipoteca (el banco nuevo) desde la Ley Hipotecaria de 2019. Además, tu contrato puede prever una comisión por subrogación, que depende del tipo de hipoteca y de los años transcurridos: revisa tu escritura, porque puede reducir el ahorro.',
     },
     {
       question: '¿Cuánto tiempo tarda el proceso de subrogación?',
-      answer: 'Entre 4 y 8 semanas habitualmente. El proceso incluye la tasación, la notificación al banco actual y su período de enervación de 15 días hábiles (plazo para igualar la oferta del banco destino). Si el banco actual no actúa o no iguala la oferta, se formaliza la firma ante notario.',
+      answer: 'Entre 4 y 8 semanas habitualmente. El proceso incluye la tasación, la notificación al banco actual y su período de enervación de 15 días naturales (plazo para igualar la oferta del banco destino). Si el banco actual no actúa o no iguala la oferta, se formaliza la firma ante notario.',
     },
     {
       question: '¿Puedo pasar mi hipoteca variable a fija haciendo una subrogación?',
@@ -119,7 +119,7 @@ const SubrogacionGuiaCompletaPage = () => {
                 <li><strong>Subrogación de deudor:</strong> cambia la persona que debe el préstamo, por ejemplo al heredar una vivienda con hipoteca. Es menos frecuente y más compleja.</li>
               </ul>
               <p>
-                El mecanismo legal es claro: el banco destino notifica al banco original tu intención de cambiar. El banco actual tiene entonces 15 días hábiles para igualar o mejorar la oferta del nuevo banco. Si no lo hace, la subrogación sigue adelante y firmas ante notario con la nueva entidad.
+                El mecanismo legal es claro: el banco destino notifica al banco original tu intención de cambiar. El banco actual tiene entonces 15 días naturales para igualar o mejorar la oferta del nuevo banco. Si no lo hace, la subrogación sigue adelante y firmas ante notario con la nueva entidad.
               </p>
 
               {/* ── 2. CUÁNDO MERECE ── */}
@@ -143,7 +143,7 @@ const SubrogacionGuiaCompletaPage = () => {
                 ))}
               </div>
               <p>
-                El principal coste para el cliente es la tasación de la vivienda, habitualmente entre 300 y 450 euros. Los gastos notariales y registrales los asume el banco que recibe la hipoteca, gracias a la Ley Hipotecaria de 2019. Esto hace que la barrera económica para subrogar sea mucho más baja de lo que muchas personas creen.
+                El principal coste para el cliente es la tasación de la vivienda, habitualmente entre 300 y 450 euros. Los gastos notariales y registrales los asume el banco nuevo, gracias a la Ley Hipotecaria de 2019. Hay que revisar además si tu contrato prevé una comisión por subrogación (más abajo detallamos los costes). Con todo, la barrera económica para subrogar suele ser más baja de lo que muchas personas creen.
               </p>
 
               {/* ── 3. SUBROGACIÓN vs NOVACIÓN ── */}
@@ -183,28 +183,96 @@ const SubrogacionGuiaCompletaPage = () => {
                 Si quieres profundizar en la diferencia entre ambas opciones, puedes consultar nuestra página de <Link to="/cambio-hipoteca" className="text-[#2EBFA5] font-medium hover:underline">cambio de hipoteca</Link>.
               </p>
 
-              {/* ── 4. EJEMPLO REAL ── */}
-              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Ejemplo real: 28.000€ ahorrados con una subrogación</h2>
+              {/* ── 4. COSTES ── */}
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">¿Qué costes tiene la subrogación?</h2>
               <p>
-                Alejandro, 38 años, tenía una hipoteca de 180.000€ contratada hace cinco años a tipo variable (euríbor + 1,20%). Con el euríbor en máximos, su tipo efectivo había llegado al 4,2% y pagaba cada mes 1.156€. Le quedaban 15 años de préstamo y estaba viendo cómo su cuota había subido más de 200€ respecto a cuando firmó.
+                Desde la entrada en vigor de la Ley Hipotecaria de 2019, los costes de la subrogación se han reducido notablemente para el cliente:
               </p>
+              <ul className="list-disc pl-6 space-y-2">
+                <li><strong>Tasación:</strong> necesaria y a cargo del cliente (habitualmente entre 300 y 450 €).</li>
+                <li><strong>Comisión por subrogación:</strong> depende del contrato y de los años transcurridos. Para hipotecas variables puede ser del 0% tras los primeros años; para fijas, puede llegar al 2% en los primeros años. Revisa tu escritura, porque esta comisión puede reducir el ahorro.</li>
+                <li><strong>Notaría y registro:</strong> en la subrogación de acreedor, la ley los atribuye al banco nuevo. El cliente habitualmente no los paga.</li>
+                <li><strong>Cancelación registral:</strong> si finalmente quieres cancelar la hipoteca antigua por completo, sí tiene coste. En la subrogación pura no es necesario.</li>
+              </ul>
+
+              {/* ── 5. PROCESO LEGAL ── */}
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">El proceso legal paso a paso</h2>
               <p>
-                Contactó con Avanza Hipotecas. Tras analizar su situación, accedimos a las ofertas de más de 20 entidades —incluyendo entidades con las que tenemos convenios que permiten conseguir tipos preferentes para nuestros clientes— y negociamos en su nombre. El resultado: una oferta de tipo fijo al 2,9% en una entidad con la que trabajamos habitualmente.
+                El proceso de subrogación tiene una estructura bien definida:
+              </p>
+              <div className="not-prose space-y-3 my-4">
+                {[
+                  { n: 1, step: 'Estudio previo', desc: 'Analizas tu hipoteca actual (tipo, plazo, capital pendiente) y las ofertas del mercado.' },
+                  { n: 2, step: 'Oferta vinculante del banco nuevo', desc: 'El nuevo banco te hace una oferta formal con las condiciones que propone.' },
+                  { n: 3, step: 'Notificación al banco actual', desc: 'El banco nuevo notifica al banco original que vas a subrogarte.' },
+                  { n: 4, step: 'Derecho de enervación', desc: 'Tu banco actual tiene 15 días naturales para mejorar la oferta del banco nuevo e igualarla o superarla.' },
+                  { n: 5, step: 'Firma ante notario', desc: 'Si el banco original no mejora la oferta, se formaliza la subrogación.' },
+                ].map(({ n, step, desc }) => (
+                  <div key={n} className="flex items-start gap-4 bg-[#E9ECEF] rounded-xl px-5 py-4">
+                    <div className="w-8 h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">{n}</div>
+                    <div>
+                      <p className="font-bold text-[#1A3C40] text-sm">{step}</p>
+                      <p className="text-gray-600 text-sm mt-0.5 leading-relaxed">{desc}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              {/* ── 6. CÁLCULO ── */}
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">¿Cómo calcular si te compensa?</h2>
+              <p>
+                El cálculo básico es sencillo: comparas el ahorro total en intereses con los costes del proceso de subrogación.
               </p>
 
               <div className="not-prose bg-white border border-gray-200 rounded-2xl overflow-hidden my-4">
                 <div className="bg-[#1A3C40] text-white px-6 py-4">
-                  <p className="font-bold">El caso de Alejandro: hipoteca de 180.000€ con 15 años restantes</p>
+                  <p className="font-bold">Ejemplo ilustrativo: hipoteca de 150.000 € con 20 años restantes</p>
                 </div>
                 <div className="p-6 space-y-3">
                   {[
-                    { label: 'Tipo anterior', value: '4,2% variable', note: 'Euríbor + 1,20%' },
-                    { label: 'Cuota anterior', value: '1.156 €/mes', note: '' },
-                    { label: 'Tipo nuevo (fijo)', value: '2,9%', note: 'Conseguido con subrogación a otra entidad' },
-                    { label: 'Nueva cuota mensual', value: '1.000 €/mes', note: '' },
-                    { label: 'Ahorro mensual', value: '156 €/mes', highlight: true, note: '' },
-                    { label: 'Ahorro total (15 años)', value: 'más de 28.000 €', highlight: true, note: '' },
-                    { label: 'Coste del proceso para Alejandro', value: '380 € (tasación)', note: 'Gastos notariales y registrales los asumió el banco destino' },
+                    { label: 'Tipo actual', value: '4,00%', note: 'Variable (euríbor + diferencial)' },
+                    { label: 'Cuota actual', value: '908,97 €/mes', note: '' },
+                    { label: 'Tipo nuevo (fijo)', value: '2,90%', note: 'Tipo supuesto a efectos del ejemplo' },
+                    { label: 'Cuota nueva', value: '824,41 €/mes', note: '' },
+                    { label: 'Ahorro mensual', value: '84,56 €/mes', note: '' },
+                    { label: 'Ahorro total en 20 años', value: '~20.300 €', note: '' },
+                    { label: 'Costes de la subrogación', value: '~400 € (tasación)', note: 'Notaría y registro los paga el banco nuevo. No incluye una posible comisión de subrogación, que depende de tu contrato' },
+                    { label: 'Ahorro neto estimado', value: '~19.900 €', highlight: true, note: 'Antes de una posible comisión de subrogación' },
+                  ].map((row, i) => (
+                    <div key={i} className={`flex flex-col sm:flex-row sm:justify-between sm:items-center px-4 py-2.5 rounded-lg gap-1 ${row.highlight ? 'bg-[#2EBFA5]/10' : 'bg-gray-50'}`}>
+                      <div>
+                        <p className={`text-sm ${row.highlight ? 'font-bold text-[#1A3C40]' : 'text-gray-600'}`}>{row.label}</p>
+                        {row.note && <p className="text-xs text-gray-400">{row.note}</p>}
+                      </div>
+                      <span className={`font-bold whitespace-nowrap ${row.highlight ? 'text-[#1A3C40] text-base' : 'text-gray-800 text-sm'}`}>{row.value}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* ── 7. EJEMPLO ILUSTRATIVO ── */}
+              <h2 className="text-2xl font-bold text-[#1A3C40] pt-4">Ejemplo ilustrativo: ahorro de unos 20.000 € con una subrogación</h2>
+              <p>
+                Imaginemos una hipoteca variable de 180.000 € de capital pendiente, con 15 años restantes y un tipo efectivo actual del 4,2% (euríbor más diferencial). La cuota mensual sería de 1.349,55 €.
+              </p>
+              <p>
+                Supongamos que, tras comparar entidades, se consigue una oferta de tipo fijo del 2,9%. Es un tipo supuesto a efectos del ejemplo, no una oferta real. La nueva cuota sería de 1.234,41 €.
+              </p>
+
+              <div className="not-prose bg-white border border-gray-200 rounded-2xl overflow-hidden my-4">
+                <div className="bg-[#1A3C40] text-white px-6 py-4">
+                  <p className="font-bold">Ejemplo ilustrativo: hipoteca de 180.000 € con 15 años restantes</p>
+                </div>
+                <div className="p-6 space-y-3">
+                  {[
+                    { label: 'Tipo anterior', value: '4,2% variable', note: 'Euríbor + diferencial' },
+                    { label: 'Cuota anterior', value: '1.349,55 €/mes', note: '' },
+                    { label: 'Tipo nuevo (fijo)', value: '2,9%', note: 'Tipo supuesto a efectos del ejemplo' },
+                    { label: 'Nueva cuota mensual', value: '1.234,41 €/mes', note: '' },
+                    { label: 'Ahorro mensual', value: '115,14 €/mes', highlight: true, note: '' },
+                    { label: 'Ahorro total (15 años)', value: '~20.700 €', highlight: true, note: '' },
+                    { label: 'Coste del proceso (a modo de ejemplo)', value: '380 € (tasación)', note: 'Notaría y registro los paga el banco nuevo. No incluye una posible comisión de subrogación' },
+                    { label: 'Ahorro neto estimado', value: '~20.300 €', highlight: true, note: 'Antes de una posible comisión de subrogación' },
                   ].map((row, i) => (
                     <div key={i} className={`flex flex-col sm:flex-row sm:justify-between sm:items-center px-4 py-2.5 rounded-lg gap-1 ${row.highlight ? 'bg-[#2EBFA5]/10' : 'bg-gray-50'}`}>
                       <div>
@@ -218,7 +286,7 @@ const SubrogacionGuiaCompletaPage = () => {
               </div>
 
               <p>
-                El proceso completo tardó seis semanas desde la primera consulta hasta la firma. El banco anterior intentó ejercer su derecho de enervación igualando la oferta, pero las condiciones del banco destino seguían siendo superiores. Alejandro firmó ante notario con plena tranquilidad y ahora tiene una cuota fija que no cambiará hasta que termine de pagar.
+                En un caso real, el resultado depende del tipo que ofrezca la nueva entidad, de si el banco actual iguala la oferta durante el derecho de enervación y de las comisiones previstas en tu contrato. Por eso conviene hacer los números con tu hipoteca concreta.
               </p>
 
               {/* ── CTA CALCULADORA ── */}

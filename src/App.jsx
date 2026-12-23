@@ -18,10 +18,8 @@ const HipotecaNoResidentesPage = lazy(() => import('@/pages/HipotecaNoResidentes
 const HipotecaReformaPage      = lazy(() => import('@/pages/HipotecaReformaPage'));
 const SobreNosotrosPage        = lazy(() => import('@/pages/SobreNosotrosPage'));
 const BlogPage                 = lazy(() => import('@/pages/BlogPage'));
-const HipotecaFijaVariablePage    = lazy(() => import('@/pages/blog/HipotecaFijaVariablePage'));
 const AhorroComprarViviendaPage   = lazy(() => import('@/pages/blog/AhorroComprarViviendaPage'));
 const EuriborHipotecaPage         = lazy(() => import('@/pages/blog/EuriborHipotecaPage'));
-const SubrogacionHipotecariaPage  = lazy(() => import('@/pages/blog/SubrogacionHipotecariaPage'));
 const SubrogacionGuiaCompletaPage = lazy(() => import('@/pages/blog/SubrogacionGuiaCompletaPage'));
 const HipotecaJoven2026Page       = lazy(() => import('@/pages/blog/HipotecaJoven2026Page'));
 const Hipoteca100ComoConseguirlaPage = lazy(() => import('@/pages/blog/Hipoteca100ComoConseguirlaPage'));
@@ -59,10 +57,8 @@ function App() {
             <Route path="/hipoteca-reforma"                                    element={<HipotecaReformaPage />} />
             <Route path="/sobre-nosotros"                                      element={<SobreNosotrosPage />} />
             <Route path="/blog"                                                element={<BlogPage />} />
-            <Route path="/blog/hipoteca-fija-o-variable-2026"                 element={<HipotecaFijaVariablePage />} />
             <Route path="/blog/cuanto-dinero-necesito-para-comprar-vivienda"  element={<AhorroComprarViviendaPage />} />
             <Route path="/blog/que-es-el-euribor"                             element={<EuriborHipotecaPage />} />
-            <Route path="/blog/subrogacion-hipotecaria"                       element={<SubrogacionHipotecariaPage />} />
             <Route path="/blog/subrogacion-hipotecaria-guia-completa"         element={<SubrogacionGuiaCompletaPage />} />
             <Route path="/blog/hipoteca-joven-2026-requisitos"                element={<HipotecaJoven2026Page />} />
             <Route path="/blog/hipoteca-al-100-como-conseguirla-2026"         element={<Hipoteca100ComoConseguirlaPage />} />

@@ -11,6 +11,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^sitemap\.xml$ - [L,T=application/xml]
   RewriteRule ^robots\.txt$ - [L,T=text/plain]
 
+  # Retired duplicate articles: permanent redirect to the page that stays.
+  RewriteRule ^blog/subrogacion-hipotecaria/?$ /blog/subrogacion-hipotecaria-guia-completa [R=301,L]
+  RewriteRule ^blog/hipoteca-fija-o-variable-2026/?$ /blog/hipoteca-fija-variable-mixta-2026 [R=301,L]
+
   # Trailing slash: /hipoteca-100/ -> 301 -> /hipoteca-100 (home "/" is untouched).
   RewriteRule ^(.+)/$ /$1 [R=301,L]
 

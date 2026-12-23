@@ -10,17 +10,17 @@ const stats = [
 ];
 
 const Trust = () => (
-  <section className="section-padding bg-white">
-    <div className="container mx-auto px-4">
+  <section className="py-20 md:py-28 bg-white">
+    <div className="container mx-auto px-4 lg:px-8 xl:px-12">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         className="text-center mb-16"
       >
-        <h2 className="text-4xl md:text-5xl font-bold text-[#1A3C40] mb-6">
+        <h2 className="font-display text-4xl md:text-5xl font-bold text-[#10333A] mb-6">
           La confianza de
-          <span className="text-[#2EBFA5] block">miles de familias</span>
+          <span className="text-[#1F9C87] block">miles de familias</span>
         </h2>
       </motion.div>
 
@@ -32,13 +32,13 @@ const Trust = () => (
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: index * 0.1 }}
-            className="text-center"
+            className="text-center bg-[#EEF7F5] rounded-3xl p-6 md:p-8"
           >
-            <div className="w-16 h-16 bg-[#1A3C40] rounded-full flex items-center justify-center mx-auto mb-4">
+            <div className="w-16 h-16 bg-[#10333A] rounded-full ring-4 ring-[#35E0C0]/60 flex items-center justify-center mx-auto mb-4">
               <stat.icon className="w-8 h-8 text-white" />
             </div>
-            <div className="text-3xl md:text-4xl font-bold text-[#1A3C40] mb-2">{stat.number}</div>
-            <div className="text-gray-600">{stat.label}</div>
+            <div className="font-display text-3xl md:text-4xl font-bold text-[#10333A] mb-2">{stat.number}</div>
+            <div className="text-[#4F6B70]">{stat.label}</div>
           </motion.div>
         ))}
       </div>

@@ -31,8 +31,8 @@ const marqueeVariants = {
 
 const BankPartners = () => {
   return (
-    <section className="bg-white py-12 md:py-16">
-      <div className="container mx-auto px-4 text-center">
+    <section className="bg-white py-16 md:py-24">
+      <div className="container mx-auto px-4 lg:px-8 xl:px-12 text-center">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -40,16 +40,16 @@ const BankPartners = () => {
           transition={{ duration: 0.5 }}
           className="mb-12"
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-[#1A3C40] mb-4">
+          <h2 className="font-display text-3xl md:text-4xl font-bold text-[#10333A] mb-4">
             Trabajamos con los principales bancos
           </h2>
-          <p className="text-lg text-gray-700 max-w-2xl mx-auto">
+          <p className="text-lg text-[#4F6B70] max-w-2xl mx-auto">
             Comparamos por ti entre más de 20 entidades para asegurarte la mejor oferta.
           </p>
         </motion.div>
       </div>
       <div
-        className="relative max-w-screen-xl mx-auto"
+        className="relative mx-auto"
         aria-label="Carrusel de logos de bancos"
       >
         <div className="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-white to-transparent z-10"></div>

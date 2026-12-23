@@ -12,10 +12,17 @@ module.exports = {
 			center: true,
 			padding: '2rem',
 			screens: {
-				'2xl': '1400px',
+				'2xl': '1800px',
 			},
 		},
 		extend: {
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Space Grotesk"', 'Inter', 'ui-sans-serif', 'sans-serif'],
+      },
+      colors: {
+        brand: { dark:'#10333A', mint:'#35E0C0', soft:'#EEF7F5', teal:'#1F9C87', muted:'#4F6B70' },
+      },
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',

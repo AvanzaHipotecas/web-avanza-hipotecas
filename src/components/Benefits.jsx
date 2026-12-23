@@ -37,21 +37,21 @@ const Benefits = () => {
   ];
 
   return (
-    <section id="beneficios" className="section-padding bg-[#E9ECEF]">
-      <div className="container mx-auto px-4">
+    <section id="beneficios" className="py-20 md:py-28 bg-[#EEF7F5]">
+      <div className="container mx-auto px-4 lg:px-8 xl:px-12">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-[#1A3C40] mb-6">
+          <h2 className="font-display text-4xl md:text-5xl font-bold text-[#10333A] mb-6">
             ¿Por qué nos eligen
-            <span className="text-[#2EBFA5] block">los clientes?</span>
+            <span className="text-[#1F9C87] block">los clientes?</span>
           </h2>
-          <p className="text-xl text-gray-700 max-w-3xl mx-auto">
+          <p className="text-xl text-[#4F6B70] max-w-3xl mx-auto">
             Somos especialistas en conseguir las mejores condiciones hipotecarias. 
-            <span className="font-bold block text-[#1A3C40]">Nuestro equipo de expertos trabaja para ti, no para los bancos.</span>
+            <span className="font-bold block text-[#10333A]">Nuestro equipo de expertos trabaja para ti, no para los bancos.</span>
           </p>
         </motion.div>
 
@@ -63,13 +63,13 @@ const Benefits = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              className="bg-white rounded-xl p-8 shadow-custom hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group flex flex-col"
+              className="bg-white rounded-3xl p-8 shadow-sm border border-[#10333A]/5 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group flex flex-col"
             >
-              <div className="w-16 h-16 bg-[#1A3C40] rounded-xl flex items-center justify-center mb-6 group-hover:bg-[#2EBFA5] transition-colors duration-300 shrink-0">
+              <div className="w-16 h-16 bg-[#10333A] rounded-2xl flex items-center justify-center mb-6 group-hover:bg-[#1F9C87] transition-colors duration-300 shrink-0">
                 <benefit.icon className="w-8 h-8 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-[#1A3C40] mb-4">{benefit.title}</h3>
-              <p className="text-gray-600 leading-relaxed">{benefit.description}</p>
+              <h3 className="font-display text-xl font-bold text-[#10333A] mb-4">{benefit.title}</h3>
+              <p className="text-[#4F6B70] leading-relaxed">{benefit.description}</p>
             </motion.div>
           ))}
         </div>

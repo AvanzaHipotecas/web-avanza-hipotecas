@@ -47,8 +47,8 @@ const footerLinks = {
       href: '/politica-cookies'
     }]
   };
-  return <footer className="bg-[#1A3C40] text-white">
-          <div className="container mx-auto px-4 py-16">
+  return <footer className="overflow-x-clip bg-[#1A3C40] text-white">
+          <div className="container mx-auto px-4 lg:px-8 xl:px-12 py-16">
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
               <motion.div initial={{
           opacity: 0,

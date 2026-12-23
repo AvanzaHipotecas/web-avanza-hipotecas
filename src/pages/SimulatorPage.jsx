@@ -18,7 +18,7 @@ const SimulatorPage = () => {
         <meta property="og:title" content="Simulador de Hipoteca - Avanza Hipotecas" />
         <meta property="og:description" content="Calcula la cuota de tu hipoteca con nuestro simulador online. Obtén una estimación de tus pagos mensuales y el total de intereses." />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://avanzahipotecas.com/simulador" />
+        <link rel="canonical" href="https://avanzahipotecas.es/simulador" />
       </Helmet>
       <Simulator />
     </motion.div>

@@ -16,7 +16,7 @@ const BrokerVsBanco = () => {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: 'Bróker hipotecario o banco: por qué conviene un intermediario',
-    description: 'Un bróker hipotecario compara varias entidades, ahorra tiempo en gestiones y negocia mejores condiciones que acudir directamente al banco. Estudio sin coste.',
+    description: 'Un bróker hipotecario compara varias entidades, ahorra gestiones y negocia mejores condiciones que acudir al banco. Solicita un estudio sin coste.',
     datePublished: '2026-08-12',
     author: { '@type': 'Organization', name: 'Avanza Hipotecas' },
     publisher: {
@@ -34,9 +34,9 @@ const BrokerVsBanco = () => {
     <>
       <Helmet>
         <title>Bróker hipotecario vs banco | Avanza Hipotecas</title>
-        <meta name="description" content="Un bróker hipotecario compara varias entidades, ahorra tiempo en gestiones y negocia mejores condiciones que acudir directamente al banco. Estudio sin coste." />
+        <meta name="description" content="Un bróker hipotecario compara varias entidades, ahorra gestiones y negocia mejores condiciones que acudir al banco. Solicita un estudio sin coste." />
         <meta property="og:title" content="Bróker hipotecario vs banco | Avanza Hipotecas" />
-        <meta property="og:description" content="Un bróker hipotecario compara varias entidades, ahorra tiempo en gestiones y negocia mejores condiciones que acudir directamente al banco. Estudio sin coste." />
+        <meta property="og:description" content="Un bróker hipotecario compara varias entidades, ahorra gestiones y negocia mejores condiciones que acudir al banco. Solicita un estudio sin coste." />
         <meta property="og:url" content="https://avanzahipotecas.es/blog/broker-hipotecario-vs-banco" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="article" />

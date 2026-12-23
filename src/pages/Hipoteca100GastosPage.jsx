@@ -151,9 +151,9 @@ const Hipoteca100GastosPage = () => {
     <>
       <Helmet>
         <title>Hipoteca 100% + Gastos | Financia precio y gastos de compra | Avanza Hipotecas</title>
-        <meta name="description" content="Hipoteca que financia el 100% del precio de compraventa más notaría, registro e impuestos. Sin ahorros para entrada ni gastos. Estudio gratuito con más de 20 bancos." />
+        <meta name="description" content="Hipoteca que financia el 100% del precio más notaría, registro e impuestos, sin ahorros para entrada ni gastos. Estudio gratuito con más de 20 bancos." />
         <meta property="og:title" content="Hipoteca 100% + Gastos | Financia precio y gastos de compra | Avanza Hipotecas" />
-        <meta property="og:description" content="Hipoteca que financia el 100% del precio de compraventa más notaría, registro e impuestos. Sin ahorros para entrada ni gastos. Estudio gratuito con más de 20 bancos." />
+        <meta property="og:description" content="Hipoteca que financia el 100% del precio más notaría, registro e impuestos, sin ahorros para entrada ni gastos. Estudio gratuito con más de 20 bancos." />
         <meta property="og:url" content="https://avanzahipotecas.es/hipoteca-100-gastos" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

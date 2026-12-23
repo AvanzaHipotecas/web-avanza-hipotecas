@@ -151,9 +151,9 @@ const HipotecaReformaPage = () => {
     <>
       <Helmet>
         <title>Hipoteca + Reforma | Compra y reforma en un solo préstamo | Avanza Hipotecas</title>
-        <meta name="description" content="Hipoteca que financia el precio de compra y el coste de la reforma en un solo préstamo. Sin créditos adicionales. Estudio gratuito con comparativa de más de 20 bancos." />
+        <meta name="description" content="Hipoteca que financia la compra y la reforma de la vivienda en un solo préstamo, sin créditos adicionales. Estudio gratuito con más de 20 bancos." />
         <meta property="og:title" content="Hipoteca + Reforma | Compra y reforma en un solo préstamo | Avanza Hipotecas" />
-        <meta property="og:description" content="Hipoteca que financia el precio de compra y el coste de la reforma en un solo préstamo. Sin créditos adicionales. Estudio gratuito con comparativa de más de 20 bancos." />
+        <meta property="og:description" content="Hipoteca que financia la compra y la reforma de la vivienda en un solo préstamo, sin créditos adicionales. Estudio gratuito con más de 20 bancos." />
         <meta property="og:url" content="https://avanzahipotecas.es/hipoteca-reforma" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

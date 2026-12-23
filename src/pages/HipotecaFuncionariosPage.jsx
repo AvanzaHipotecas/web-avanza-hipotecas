@@ -151,9 +151,9 @@ const HipotecaFuncionariosPage = () => {
     <>
       <Helmet>
         <title>Hipoteca para Funcionarios | Aprovecha tu estabilidad laboral | Avanza Hipotecas</title>
-        <meta name="description" content="Hipoteca para funcionarios: aprovecha tu estabilidad laboral para conseguir las mejores condiciones del mercado. Financiación hasta el 100%. Estudio gratuito con más de 20 bancos." />
+        <meta name="description" content="Hipoteca para funcionarios: aprovecha tu estabilidad laboral para obtener las mejores condiciones y financiación hasta el 100%. Estudio gratuito." />
         <meta property="og:title" content="Hipoteca para Funcionarios | Aprovecha tu estabilidad laboral | Avanza Hipotecas" />
-        <meta property="og:description" content="Hipoteca para funcionarios: aprovecha tu estabilidad laboral para conseguir las mejores condiciones del mercado. Financiación hasta el 100%. Estudio gratuito con más de 20 bancos." />
+        <meta property="og:description" content="Hipoteca para funcionarios: aprovecha tu estabilidad laboral para obtener las mejores condiciones y financiación hasta el 100%. Estudio gratuito." />
         <meta property="og:url" content="https://avanzahipotecas.es/hipoteca-funcionarios" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

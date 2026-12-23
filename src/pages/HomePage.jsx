@@ -83,9 +83,9 @@ const HomePage = () => {
     <main>
       <Helmet>
         <title>Avanza Hipotecas | Broker Hipotecario — Negociamos tu hipoteca</title>
-        <meta name="description" content="Negociamos con más de 20 bancos para conseguirte la mejor hipoteca. Analizamos tu caso, comparamos ofertas y gestionamos todo el proceso. Estudio gratuito y sin compromiso." />
+        <meta name="description" content="Negociamos con más de 20 bancos para conseguirte la mejor hipoteca: analizamos tu caso, comparamos ofertas y gestionamos todo. Estudio gratuito." />
         <meta property="og:title" content="Avanza Hipotecas | Broker Hipotecario — Negociamos tu hipoteca" />
-        <meta property="og:description" content="Negociamos con más de 20 bancos para conseguirte la mejor hipoteca. Analizamos tu caso, comparamos ofertas y gestionamos todo el proceso. Estudio gratuito y sin compromiso." />
+        <meta property="og:description" content="Negociamos con más de 20 bancos para conseguirte la mejor hipoteca: analizamos tu caso, comparamos ofertas y gestionamos todo. Estudio gratuito." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://avanzahipotecas.es/" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />

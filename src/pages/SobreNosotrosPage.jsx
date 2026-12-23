@@ -53,7 +53,7 @@ const SobreNosotrosPage = () => {
         <title>Sobre nosotros | Avanza Hipotecas — Tu equipo de intermediación hipotecaria</title>
         <meta
           name="description"
-          content="Somos un equipo especializado en intermediación hipotecaria. No somos un comparador: negociamos por ti con más de 20 bancos para que firmes en las mejores condiciones posibles."
+          content="Equipo especializado en intermediación hipotecaria. No somos un comparador: negociamos por ti con más de 20 bancos y buscamos las mejores condiciones."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://avanzahipotecas.es/sobre-nosotros" />

@@ -151,9 +151,9 @@ const HipotecaNoResidentesPage = () => {
     <>
       <Helmet>
         <title>Hipoteca para No Residentes | Compra vivienda en España desde el extranjero | Avanza Hipotecas</title>
-        <meta name="description" content="Hipoteca para no residentes y extranjeros que quieren comprar vivienda en España. Gestión completa a distancia, comparativa de más de 20 bancos. Estudio gratuito sin compromiso." />
+        <meta name="description" content="Hipoteca para no residentes que compran vivienda en España: gestión completa a distancia y comparativa de más de 20 bancos. Estudio gratuito." />
         <meta property="og:title" content="Hipoteca para No Residentes | Compra vivienda en España desde el extranjero | Avanza Hipotecas" />
-        <meta property="og:description" content="Hipoteca para no residentes y extranjeros que quieren comprar vivienda en España. Gestión completa a distancia, comparativa de más de 20 bancos. Estudio gratuito sin compromiso." />
+        <meta property="og:description" content="Hipoteca para no residentes que compran vivienda en España: gestión completa a distancia y comparativa de más de 20 bancos. Estudio gratuito." />
         <meta property="og:url" content="https://avanzahipotecas.es/hipoteca-no-residentes" />
         <meta property="og:image" content="https://avanzahipotecas.es/og-image.jpg" />
         <meta property="og:type" content="website" />

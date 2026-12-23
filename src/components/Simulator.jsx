@@ -137,10 +137,10 @@ const Simulator = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-[#1A3C40] mb-6">
+          <h1 className="text-4xl md:text-5xl font-bold text-[#1A3C40] mb-6">
             Simulador de
             <span className="text-[#2EBFA5] block">Hipoteca</span>
-          </h2>
+          </h1>
           <p className="text-xl text-gray-700 max-w-3xl mx-auto">
             Calcula cuánto necesitas financiar, incluyendo impuestos y gastos de compraventa
           </p>

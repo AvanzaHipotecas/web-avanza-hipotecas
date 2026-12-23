@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
@@ -26,6 +26,7 @@ const Header = () => {
   const [mobileMejorarOpen, setMobileMejorarOpen] = useState(false);
   const desktopNavRef = useRef(null);
   const navigate = useNavigate();
+  const compact = useLocation().pathname === '/';
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -55,8 +56,8 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white text-[#10333A] shadow-md">
-      <nav className="container mx-auto px-4 lg:px-8 xl:px-12 py-2">
-        <div className="flex items-center h-[80px]">
+      <nav className={`container mx-auto px-4 lg:px-8 xl:px-12 py-2 ${compact ? 'max-md:py-0' : ''}`}>
+        <div className={`flex items-center h-[80px] ${compact ? 'max-md:h-14' : ''}`}>
 
           {/* Logo */}
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} className="flex-shrink-0">
@@ -64,7 +65,7 @@ const Header = () => {
               <img
                 src="https://horizons-cdn.hostinger.com/46b65610-3610-4aaa-b75e-344adbd2c5fe/transparente---copia-5zX4t.png"
                 alt="Logo Avanza Hipotecas"
-                className="h-16 min-[1366px]:h-[72px] min-[1700px]:h-[76px] w-auto"
+                className={`h-16 min-[1366px]:h-[72px] min-[1700px]:h-[76px] w-auto ${compact ? 'max-md:h-10' : ''}`}
                 width="64" height="64"
                 fetchpriority="high"
               />

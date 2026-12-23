@@ -46,6 +46,10 @@ const Hero = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
+  const scrollToForm = () => {
+    document.getElementById('hero-form')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
     setFormData((prev) => ({ ...prev, [name]: type === 'checkbox' ? checked : value }));
@@ -100,25 +104,25 @@ const Hero = () => {
   };
 
   return (
-    <section id="inicio" className="relative bg-white pt-24 pb-12 md:pb-16 lg:pt-[108px] lg:pb-10">
+    <section id="inicio" className="relative bg-white pt-24 max-md:pt-[68px] pb-12 md:pb-16 lg:pt-[108px] lg:pb-10">
       <div className="container mx-auto px-4 lg:px-8 xl:px-12 relative z-10">
         <div style={{ '--hh': 'clamp(800px, calc(98vw - 509px), 1108px)', '--tw': 'calc(0.55 * (min(100vw, 1800px) - 96px) - 0.3295 * var(--hh) - 80px)' }} className="relative isolate overflow-hidden rounded-[32px] bg-[#10333A] shadow-xl flex flex-col xl:grid xl:grid-cols-[38%_minmax(0,1fr)_clamp(360px,27%,440px)] xl:items-center xl:gap-0 xl:min-h-[800px] xl:px-12 xl:py-10 2xl:px-16 2xl:py-12">
           {/* Foto: en móvil/tablet va entre el texto y el formulario; en ordenador es el fondo de todo el bloque */}
-          <div className="order-2 relative xl:order-none xl:absolute xl:inset-0 xl:-z-10">
+          <div className="order-2 max-md:order-1 relative xl:order-none xl:absolute xl:inset-0 xl:-z-10">
             <img
               src="/portada-pareja.jpg"
               alt="Pareja sonriente con las llaves de su nueva vivienda"
-              className="block w-full h-auto xl:absolute xl:bottom-0 xl:left-[55%] xl:-translate-x-[55%] xl:w-auto xl:max-w-none xl:h-[var(--hh)]"
+              className="block w-full h-auto max-md:h-[270px] max-md:object-cover max-md:object-[55%_50%] xl:absolute xl:bottom-0 xl:left-[55%] xl:-translate-x-[55%] xl:w-auto xl:max-w-none xl:h-[var(--hh)]"
               width="2197"
               height="1167"
               fetchpriority="high"
             />
-            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#10333A] to-transparent xl:hidden" />
+            <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#10333A] to-transparent max-md:hidden xl:hidden" />
           </div>
 
           {/* Texto */}
-          <div className="order-1 px-6 pt-10 pb-4 md:px-12 md:pt-12 text-center xl:text-left xl:p-0 xl:pr-6 xl:col-start-1 xl:max-w-[var(--tw)]">
-            <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
+          <div className="order-1 max-md:order-2 max-md:relative max-md:z-10 max-md:mx-4 max-md:-mt-11 max-md:mb-3 max-md:p-5 max-md:rounded-3xl max-md:bg-white max-md:shadow-xl px-6 pt-10 pb-4 md:px-12 md:pt-12 text-center xl:text-left xl:p-0 xl:pr-6 xl:col-start-1 xl:max-w-[var(--tw)]">
+            <motion.div className="max-md:hidden" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
               <span className="inline-block rounded-full bg-[#35E0C0] text-[#10333A] text-xs sm:text-sm font-bold px-4 py-1.5 mb-5">
                 Un experto a tu lado · Desde el primer día
               </span>
@@ -127,28 +131,34 @@ const Hero = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-4xl md:text-6xl xl:text-[length:min(3.75rem,calc((var(--tw)_-_24px)/7.9))] [text-wrap:balance] font-display font-bold leading-tight mb-5 text-white"
+              className="text-4xl md:text-6xl xl:text-[length:min(3.75rem,calc((var(--tw)_-_24px)/7.9))] [text-wrap:balance] font-display font-bold leading-tight mb-5 text-white max-md:text-[28px] max-md:text-[#10333A] max-md:mb-4"
             >
-              Encontramos y&nbsp;negociamos<span className="block text-[#35E0C0]">la mejor hipoteca para ti</span>
+              Encontramos y&nbsp;negociamos<span className="block text-[#35E0C0] max-md:text-[#1F9C87]">la mejor hipoteca para ti</span>
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
-              className="text-lg md:text-xl xl:text-base 2xl:text-xl mb-5 text-[#D5E7E4] max-w-3xl mx-auto xl:mx-0"
+              className="text-lg md:text-xl xl:text-base 2xl:text-xl mb-5 text-[#D5E7E4] max-w-3xl mx-auto xl:mx-0 max-md:hidden"
             >
               Negociamos con más de 20 bancos para conseguirte la mejor hipoteca. Sin complicaciones, sin perder tiempo y con un experto a tu lado desde el primer día.
             </motion.p>
+            <div className="md:hidden mb-4">
+              <Button type="button" onClick={scrollToForm} className="w-full h-auto rounded-full bg-[#10333A] hover:bg-[#1a4a53] text-white font-bold text-lg py-4">
+                Quiero mi estudio gratuito
+              </Button>
+              <p className="mt-3 text-sm text-[#4F6B70]">Sin compromiso · Respondemos en menos de 24 horas</p>
+            </div>
             <Link
               to="/simulador"
-              className="inline-block text-[#35E0C0] underline underline-offset-4 decoration-[#35E0C0]/50 hover:decoration-[#35E0C0] font-medium text-base"
+              className="inline-block text-[#35E0C0] max-md:text-[#1F9C87] underline underline-offset-4 decoration-[#35E0C0]/50 hover:decoration-[#35E0C0] font-medium text-base"
             >
               Simular mi hipoteca
             </Link>
           </div>
 
           {/* Formulario */}
-          <div className="order-3 p-4 pt-2 md:px-12 md:pb-12 xl:p-0 xl:col-start-3">
+          <div id="hero-form" className="order-3 max-md:scroll-mt-16 p-4 pt-2 md:px-12 md:pb-12 xl:p-0 xl:col-start-3">
             <form
               onSubmit={handleSubmit}
               className="mx-auto w-full max-w-xl xl:max-w-none rounded-[28px] bg-white p-5 sm:p-6 shadow-2xl space-y-4"

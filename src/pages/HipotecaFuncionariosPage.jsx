@@ -394,7 +394,7 @@ const HipotecaFuncionariosPage = () => {
                     { n: 1, title: 'Análisis de tu perfil funcionarial', desc: 'Estudiamos tu tipo de empleo, antigüedad e ingresos' },
                     { n: 2, title: 'Búsqueda entre +20 bancos', desc: 'Seleccionamos las entidades con mejores condiciones para funcionarios' },
                     { n: 3, title: 'Presentamos tu propuesta', desc: 'Recibes un comparativo claro con las mejores opciones para tu perfil' },
-                    { n: 4, title: 'Gestión completa hasta firma', desc: 'Nos encargamos de toda la tramitación sin coste para ti' },
+                    { n: 4, title: 'Gestión completa hasta firma', desc: 'Nos encargamos de toda la tramitación. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.' },
                   ].map(({ n, title, desc }) => (
                     <div key={n} className="flex items-start">
                       <div className="w-8 h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold mr-4 mt-1 flex-shrink-0">{n}</div>

@@ -129,7 +129,7 @@ const BrokerVsBanco = () => {
                     { factor: 'Comparativa de condiciones', banco: 'No existe, solo hay una oferta', broker: 'Se comparan tipos, comisiones y plazos' },
                     { factor: 'Gestión documental', banco: 'A cargo del cliente en cada entidad', broker: 'Centralizada por el intermediario' },
                     { factor: 'Capacidad de negociación', banco: 'Limitada al margen individual del cliente', broker: 'Respaldada por el volumen de operaciones' },
-                    { factor: 'Coste del servicio', banco: 'No aplica', broker: 'Estudio sin coste ni compromiso' },
+                    { factor: 'Coste del servicio', banco: 'No aplica', broker: 'Honorarios informados por escrito antes de contratar' },
                   ].map((row, i) => (
                     <div key={i} className="grid grid-cols-1 sm:grid-cols-3 text-sm">
                       <div className="px-5 py-3 font-medium text-[#1A3C40] bg-gray-50">{row.factor}</div>

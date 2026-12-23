@@ -75,7 +75,6 @@ const schemaLocalBusiness = {
     '@type': 'Country',
     name: 'España',
   },
-  priceRange: 'Estudio gratuito y sin compromiso',
 };
 
 const HomePage = () => {

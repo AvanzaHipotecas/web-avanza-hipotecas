@@ -309,7 +309,7 @@ const SubrogacionHipotecariaProductPage = () => {
                 { n: 1, title: 'Análisis de tu hipoteca actual', desc: 'Estudiamos el capital pendiente, el tipo de interés, el plazo restante y las condiciones de tu escritura.' },
                 { n: 2, title: 'Búsqueda entre +20 entidades', desc: 'Seleccionamos las entidades que pueden ofrecerte mejores condiciones y negociamos en tu nombre.' },
                 { n: 3, title: 'Presentación de ofertas', desc: 'Recibes un comparativo claro con las mejores opciones para que elijas con información completa.' },
-                { n: 4, title: 'Gestión completa hasta la firma', desc: 'Nos encargamos de toda la tramitación documental y del proceso ante notario sin coste para ti.' },
+                { n: 4, title: 'Gestión completa hasta la firma', desc: 'Nos encargamos de toda la tramitación documental y del proceso ante notario. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.' },
               ].map(({ n, title, desc }) => (
                 <motion.div key={n} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: n * 0.1 }} className="bg-white rounded-2xl p-6 shadow-sm flex items-start gap-4">
                   <div className="w-10 h-10 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">{n}</div>

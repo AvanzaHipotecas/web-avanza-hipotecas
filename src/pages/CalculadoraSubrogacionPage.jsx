@@ -404,7 +404,7 @@ const CalculadoraSubrogacionPage = () => {
                 <span className="text-[#2EBFA5] block mt-1">Consúltanos gratis</span>
               </h2>
               <p className="text-gray-600 text-lg leading-relaxed">
-                Nuestros expertos analizan tu hipoteca actual y negocian las mejores condiciones con más de 20 entidades. Sin coste para ti.
+                Nuestros expertos analizan tu hipoteca actual y negocian las mejores condiciones con más de 20 entidades. El estudio inicial es gratuito y sin compromiso. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios.
               </p>
             </div>
 

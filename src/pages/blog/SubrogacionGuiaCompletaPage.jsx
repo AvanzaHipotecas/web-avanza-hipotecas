@@ -310,7 +310,7 @@ const SubrogacionGuiaCompletaPage = () => {
                   { n: 1, step: 'Análisis gratuito de tu hipoteca', desc: 'Nos cuentas tus condiciones actuales: tipo de interés, capital pendiente, plazo restante y entidad con la que tienes el préstamo. Estudiamos si existe margen de mejora real antes de actuar.' },
                   { n: 2, step: 'Búsqueda entre más de 20 entidades', desc: 'Accedemos a condiciones que las entidades no publican abiertamente. Tenemos convenios con entidades financieras que nos permiten conseguir tipos preferentes para nuestros clientes. Negociamos en tu nombre.' },
                   { n: 3, step: 'Presentación de las mejores ofertas', desc: 'Recibes un comparativo claro y transparente con las mejores opciones del mercado para tu perfil concreto. Tú decides, con información completa y sin presiones.' },
-                  { n: 4, step: 'Gestión completa hasta la firma', desc: 'Nos encargamos de toda la documentación, la coordinación con el banco actual, la gestión de la tasación y el proceso ante notario. Sin sorpresas ni costes ocultos.' },
+                  { n: 4, step: 'Gestión completa hasta la firma', desc: 'Nos encargamos de toda la documentación, la coordinación con el banco actual, la gestión de la tasación y el proceso ante notario.' },
                 ].map(({ n, step, desc }) => (
                   <div key={n} className="flex items-start gap-4 bg-[#E9ECEF] rounded-xl px-5 py-4">
                     <div className="w-8 h-8 bg-[#2EBFA5] text-white rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">{n}</div>

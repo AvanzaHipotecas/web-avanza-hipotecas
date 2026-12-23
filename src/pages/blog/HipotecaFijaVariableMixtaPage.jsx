@@ -339,7 +339,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 Esto aplica igualmente a las tres modalidades de hipoteca. Si quieres la mejor hipoteca fija del mercado, la mejor variable con el diferencial más bajo, o la mixta con el período fijo más largo a un tipo competitivo, nosotros buscamos la opción concreta que mejor encaja con tu situación.
               </p>
               <p>
-                Además, no cobramos nada al cliente. Nuestros honorarios los paga la entidad financiera cuando se formaliza la hipoteca, lo que significa que obtienes un estudio sin coste y acceso a las mejores condiciones del mercado. También puedes iniciar el proceso usando nuestra <Link to="/hipoteca-100" className="text-[#2EBFA5] font-medium hover:underline">página de hipotecas con financiación hasta el 100%</Link> si buscas opciones de financiación total.
+                El estudio inicial es gratuito y sin compromiso. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios. También puedes iniciar el proceso usando nuestra <Link to="/hipoteca-100" className="text-[#2EBFA5] font-medium hover:underline">página de hipotecas con financiación hasta el 100%</Link> si buscas opciones de financiación total.
               </p>
 
               {/* ── FAQ ── */}
@@ -358,7 +358,7 @@ const HipotecaFijaVariableMixtaPage = () => {
                 Hipoteca fija, variable o mixta: no hay una respuesta correcta universal. Hay una respuesta correcta para tu situación concreta, tu perfil económico y tus planes de futuro. Lo que sí está claro es que tomar esa decisión con información incompleta o sin comparar el mercado puede costarte mucho dinero.
               </p>
               <p>
-                En Avanza Hipotecas hacemos ese trabajo por ti. Analizamos tu perfil, accedemos a las mejores condiciones de más de 20 entidades y te presentamos una comparativa clara y honesta. Sin presiones, sin jerga técnica innecesaria y sin coste para ti. Y si más adelante las condiciones del mercado mejoran, también podemos ayudarte a renegociar o cambiar de banco.
+                En Avanza Hipotecas hacemos ese trabajo por ti. Analizamos tu perfil, accedemos a las mejores condiciones de más de 20 entidades y te presentamos una comparativa clara y honesta. Sin presiones y sin jerga técnica innecesaria. El estudio inicial es gratuito y sin compromiso. Antes de contratar nuestros servicios te informamos por escrito de nuestros honorarios. Y si más adelante las condiciones del mercado mejoran, también podemos ayudarte a renegociar o cambiar de banco.
               </p>
             </div>
 

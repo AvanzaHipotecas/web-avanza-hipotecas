@@ -27,7 +27,7 @@ const Benefits = () => {
     {
       icon: Shield,
       title: 'Transparencia total',
-      description: 'Te explicamos cada paso con claridad, sin letra pequeña y sin costes ocultos.',
+      description: 'Te explicamos cada paso con claridad.',
     },
     {
       icon: Award,
